@@ -22,13 +22,18 @@ The **Workspace** section of the sidebar has these items. Some items show only f
 | **Notifications** | See the questions that you sent to contacts, their answers, and sponsor amendment notices. | Everyone except medical monitors, who see **My PI Inbox** |
 | **Study Documents** | Search, upload, and manage the documents, knowledge, and artifacts for the selected study. See [Study Documents view](#study-documents-view). | Everyone |
 | **Visits** | Open the **Schedule of Assessments**, **Patients**, and **Source Quality Control** tabs. Point at **Visits** to pick a tab. See [Visits & Schedule of Assessments](/visits/overview). | Sites with at least one Visits module. Not medical monitors. |
-| **Finance** | Reconcile billable work against the budget and the CTMS. See [Finance desk](/finance/finance-desk). | Sites with the Finance module. Not medical monitors. |
+| **Finance** | See billable work found in source records, and build the study's billing rules. See [Finance](/finance/finance-desk). | Sites with the Finance module, for users who have it. Not medical monitors. |
 | **Users** | Use PI contacts for **Send to PI**. Site administrators also see a **Site users** tab to invite teammates. See [Users & site capacity](/admin/site-capacity-and-users). | Everyone except medical monitors |
 | **Insights** | See usage analytics and topic insights. See [Insights and Audit Log](/admin/site-settings). | Site administrators and platform administrators |
 | **Audit Log** | See the recorded actions at your site, including failed sign-ins. See [Audit Log](/admin/site-settings#audit-log). | Site administrators |
 | **Help** | Open this user guide in a new tab. | Everyone |
+| **Get the Chrome extension** | Open the Chrome Web Store page for the Navigator extension. It shows until the extension is installed. See [Use Navigator in Chrome](/extension/chrome-extension). | Everyone, until the extension is installed |
 
 **Visits** shows only when your site has at least one of these modules: Schedule of Assessments, Patients, or Source Quality Control. Each tab in **Visits** shows only when its module is on.
+
+The app version shows at the bottom of the sidebar. Click it to see What's New again.
+
+Sponsor administrators also have **Chat**. It answers from their own sponsor's data only.
 
 **Finance** is also an optional module. When it is on, the Chrome side panel also shows **Invoice capture**.
 

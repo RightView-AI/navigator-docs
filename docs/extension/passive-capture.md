@@ -1,32 +1,30 @@
 ---
-description: "What passive capture saves in the Navigator Chrome extension, what is sent, how often it is read, where results show, and how to turn it off."
-keywords: ["passive capture", "extension", "Chrome", "save pages", "experimental", "billable work", "finance desk", "privacy", "turn off"]
+description: "What passive capture saves in the Navigator Chrome extension, where results show, the Passive capture tab, and how to turn it off."
+keywords: ["passive capture", "extension", "Chrome", "save pages", "capture this page", "experimental", "billable work", "finance", "privacy", "turn off"]
 ---
 
 # Passive capture (experimental)
 
-Passive capture saves pages you open while you work, so Navigator can find billable work your site may have missed. It is an experimental feature of the [Navigator Chrome extension](/extension/chrome-extension). It is on by default for each user, and you can turn it off at any time. It needs the **Finance** module.
+Passive capture saves the pages you open while you work, so Navigator can find billable work your site may have missed. It is part of the [Navigator Chrome extension](/extension/chrome-extension). It needs the **Passive capture** and **Finance** modules. Medical monitors do not see it.
 
 ## Which pages are saved
 
-- The extension saves the pages you open on the web addresses that a study allows. When a study lists no addresses, it saves every page.
+- The extension saves pages on the web addresses that your studies allow. When a study lists no addresses, it saves every page.
 - It never saves pages on your CTMS web address.
-- A saved page has no password values and no scripts. The extension never saves cookies.
-- The extension saves up to 200 pages for each device each day.
+- It sends the page without password values or scripts, plus a screenshot.
+- It saves up to 200 pages for each browser each day.
 
-## What is sent
+Rightview reads the saved pages every 3 hours. Results show in [Finance](/finance/finance-desk): pick **Passive capture** in the source filter.
 
-Each saved page is sent to Rightview as the page HTML and a screenshot. Nothing is saved or sent while capture is off.
+## The Passive capture tab
 
-## How often it is read
+Open the **Capture** tab in the side panel. It shows:
 
-Rightview reads the saved pages every 3 hours to find billable work your site may have missed. For a study with billing rules, it looks for evidence of the items in those rules. Each finding names the rule it matches. Work that no rule of the study covers is not kept. A study with no billing rules uses a standard list of work types instead.
-
-## Where results show
-
-Finance reviews the results on the [Finance desk](/finance/finance-desk). The extension does not show a list of saved pages.
+- **Save pages while I work** - your switch. It is on by default.
+- **Capture this page** - save the open page now.
+- **Saved from your browser** - the pages saved for you in the last few days, with the time, the study, and a status such as **Waiting**, **Read**, **Nothing found**, or **Could not read**. A page that Navigator cannot match to a study shows **Needs a study**. Click a page to see its **Title**, **Address**, **Saved** and **Read** times, and **Items found**.
 
 ## Turn it off
 
-- **For yourself:** open the **Passive capture** view in the side panel and turn off **Save pages while I work**.
-- **For a study:** a site admin can turn capture off for each study in **Collection Settings**. The same place sets the CTMS web address.
+- **For yourself:** on the **Capture** tab, turn off **Save pages while I work**.
+- **For a study:** a Site Admin opens **Manage** > **Collection Settings** > **Passive capture** and turns off **Accept passive captures**.
