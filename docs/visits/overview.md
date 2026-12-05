@@ -42,10 +42,23 @@ Navigator reviews up to 50 pages of a PDF. For a longer PDF, a notice shows how 
 - Several checks that report the same problem on a page show as one finding.
 - Findings that Navigator is not sure about show in a separate **Needs review** list. They do not fail the document.
 - Coordinators can comment on a finding and mark it resolved.
+- In **Needs review**, click **Resolve** on an item or add a comment.
+- A finding that cites the protocol has a link. Click it to open that page of the protocol.
+
+### Re-run and export
+
+- Click **Re-run** to check the same file again.
+- Click **Export**, then **Download PDF**, to get a record of the review that a monitor can file.
+
+### Runs
+
+If your site has an eClinPro portal, the **Runs** tab lists each [auto-review](/extension/chrome-extension#auto-review) and [subject review](/extension/chrome-extension#review-one-subject). Open a run to see its report.
 
 ### Link a document to a subject and visit
 
-The **Subject link** card on the document shows its subject and visit. If there is no link, Navigator can suggest one from the page header and file name. Click **Confirm** to save it, **Change** to pick another subject and visit, or **Clear** to remove it. Medical monitors see the link but cannot change it. A linked document shows on the patient page and in that patient's Visit progress.
+The **Subject link** card on the document shows its subject and visit. If there is no link, Navigator can suggest one from the page header and file name. Click **Confirm** to save it, **Change** to pick another subject and visit, or **Clear** to remove it. Medical monitors see the link but cannot change it.
+
+If Navigator read the wrong **Subject number**, click **Change** and enter the right one. A linked document shows on the patient page and in that patient's Visit progress.
 
 Uploaded source documents are stored apart from your collection's protocol documents. Chat does not use them to answer questions.
 

@@ -32,11 +32,15 @@ Click a badge:
 
 The preview panel opens on the right. It shows:
 
-1. The document type and the file name.
+1. The document type and the file name. Click the file name to open the file.
 2. **Document Preview** - for a PDF, a viewer that can go to the cited page.
 3. **Cited Text** - the passage that Navigator used.
 
 To close the panel, click the **X**.
+
+### Document versions
+
+When a document has more than one version, its citations show the version, for example **Version 2**. A citation from an earlier version also shows **Older version**. Chat searches only the current version of each document.
 
 ### Math in answers
 

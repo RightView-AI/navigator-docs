@@ -18,11 +18,13 @@ Chat is the core of Navigator. You ask a question in plain language. Navigator s
 
 1. Click the message box at the bottom of the chat.
 2. Type your question, for example: *What are the inclusion criteria for Visit 2?*
-3. Press **Enter** or click the send button.
+3. Press **Enter** or click the send button. To add a new line without sending, press **Shift+Enter**.
 
 While Navigator works, a **Working** panel shows each step as a chip, for example a search of the trial documents. The chip of the current step shows a spinner. A completed step shows a check mark. See [View Flow](/chat/citations-and-sources#view-flow).
 
 To stop the answer early, click the send button again. It now shows a stop icon.
+
+If you leave the page while Navigator answers, your question stays. The answer fills in when it is ready.
 
 You can type your next question while Navigator answers. Press **Enter**. The message box shows **queued**, and Navigator sends the question when the current answer ends.
 
