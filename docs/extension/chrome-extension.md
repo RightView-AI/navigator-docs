@@ -50,9 +50,8 @@ Each view except Chat shows a **Study** picker at the top. To start a run from t
 
 ## Chat
 
-Chat in the panel works like chat in the main app. See [Ask questions in chat](/chat/asking-questions). Three controls are specific to the panel:
+Chat in the panel works like chat in the main app. See [Ask questions in chat](/chat/asking-questions). Each question in the panel also sends the visible text of the active tab, so you can ask about the page you are on. Navigator uses the page only when the question is about it. For example: *"Does this record meet Visit 2 requirements?"* Two controls are specific to the panel:
 
-- **Cross-reference current screen** - a checkbox below the message box. Select it before you send, and Navigator also reads the visible text of the active tab for that one message. For example: *"Does this record meet Visit 2 requirements?"*
 - **Open the full Rightview app** - the arrow icon at the top. It opens Navigator in a new tab.
 - **Sign out** - the icon at the top. Navigator asks **Sign out of Rightview?** Click **Sign out** to confirm. A capture in progress in the panel stops.
 
