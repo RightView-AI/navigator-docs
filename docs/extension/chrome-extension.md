@@ -42,17 +42,17 @@ The icon rail on the left changes the view. Each icon has a short label, and poi
 | **Screening** | Pre-screening | Check a patient record against the study eligibility criteria. | Pre-screening |
 | **Invoices** | Invoice capture | Capture invoice lines from a CTMS page into Finance. | Finance |
 | **Save page** | Save page | Save the text of the active tab as a shared study document. | None |
+| **Capture** | Passive capture | Save the pages you open while you work, or capture the open page by hand. **Experimental**. See [Passive capture](/extension/passive-capture). | Passive capture and Finance |
 | **History** | Chat history | Open your recent chats, including pre-screening runs. | None |
 
-Medical monitors do not see **Source QC** or **Invoices**, even when the module is on.
+Medical monitors do not see **Source QC**, **Invoices**, or **Capture**, even when the module is on.
 
 Each view except Chat shows a **Study** picker at the top. To start a run from the keyboard, press **Ctrl+Enter** (**Cmd+Enter** on a Mac). Click the back arrow to return to chat.
 
 ## Chat
 
-Chat in the panel works like chat in the main app. See [Ask questions in chat](/chat/asking-questions). Three controls are specific to the panel:
+Chat in the panel works like chat in the main app. See [Ask questions in chat](/chat/asking-questions). Each question in the panel also sends the visible text of the active tab, so you can ask about the page you are on. Navigator uses the page only when the question is about it. For example: *"Does this record meet Visit 2 requirements?"* Two controls are specific to the panel:
 
-- **Cross-reference current screen** - a checkbox below the message box. Select it before you send, and Navigator also reads the visible text of the active tab for that one message. For example: *"Does this record meet Visit 2 requirements?"*
 - **Open the full Rightview app** - the arrow icon at the top. It opens Navigator in a new tab.
 - **Sign out** - the icon at the top. Navigator asks **Sign out of Rightview?** Click **Sign out** to confirm. A capture in progress in the panel stops.
 
@@ -73,13 +73,35 @@ Source QC reviews a source document against the ALCOA+ dimensions and the protoc
 </video>
 
 1. Open the source document in a browser tab, for example a page in your EDC.
-2. In the rail, select **Source QC** and click **Run Source QC**.
+2. In the rail, select **Source QC** and click **Capture screen and PDFs**.
 3. The extension captures the full page of the active tab. Chrome shows a "started debugging this browser" banner until the capture finishes.
-4. Navigator analyzes the capture. The panel shows each finding as a **Flag** or a **Note**, or **No issues found**. Click **Run again** to repeat the run.
+4. Navigator analyzes the capture. The panel shows each finding as a **Flag** or a **Note**, or **No issues found**. Click **Capture again** to repeat the run.
 
 Navigator also saves the capture in **Visits → Source Quality Control**, where you can see all findings, add comments, and mark issues resolved. Click **Open in Rightview** to go there.
 
 A PDF or image that you open directly in its own tab is captured as the original file, and Navigator checks every page of the PDF. For a PDF from your computer, first turn on [access to local files](#allow-access-to-local-files). Then open the PDF in a Chrome tab and run as usual. This works for Source QC, the source tab in Cross-check with EDC, and Pre-screening. If the PDF is inside another page, the extension cannot get the file, and the panel shows **This tab is a PDF**. Upload that PDF to Navigator directly.
+
+### Auto-review
+
+Auto-review checks many visits in one run. It shows only when your site has an eClinPro portal set up.
+
+1. In eClinPro, open the study's subject list.
+2. In the **Source QC** view, click **Run auto-review**.
+3. Navigator checks the visits from the last 30 days that it has not checked yet. Keep the panel open until the upload ends.
+4. Navigator emails you a report that lists what to review first.
+
+Open past runs in **Visits → Source Quality Control**, on the **Runs** tab.
+
+### Review one subject
+
+Subject review checks all the records of one subject. It shows only when your site has an eClinPro portal set up. It needs extension version 1.13.0 or later.
+
+1. In eClinPro, open the subject's page.
+2. In the **Source QC** view, click **Review this subject**.
+3. Navigator checks the subject's documents, medications, adverse events, consent and visits.
+4. The panel lists each issue, with a link to the full report.
+
+If the panel shows **Wrong study?**, pick the right study and review the subject again. Open past reviews in **Visits → Source Quality Control**, on the **Runs** tab.
 
 ## Cross-check with EDC
 
@@ -145,7 +167,13 @@ Click **Continue in chat** under the result to ask follow-up questions about the
 
 ## Invoice capture
 
-Invoice capture reads invoice lines from a CTMS page and saves them in Finance. In the rail, select **Invoices**. For the full steps, see [Capture a CTMS page with Invoice capture](/finance/finance-desk#capture-a-ctms-page-with-invoice-capture).
+Invoice capture reads invoice lines from a CTMS page and saves them in Finance. 
+
+1. Open the invoice page in your CTMS.
+2. In the rail, select **Invoices** and click **Capture invoices**.
+3. Untick the rows you do not want, then click **Save**.
+
+Click **View in Finance** to see the saved lines. See [Saved invoice lines](/finance/finance-desk#saved-invoice-lines).
 
 ## Save page
 
@@ -200,5 +228,5 @@ You can also skip this setting. Open the document in a browser tab (most EDCs an
 
 - [Ask questions in chat](/chat/asking-questions)
 - [Visits & Source Quality Control](/visits/overview)
-- [Finance desk](/finance/finance-desk)
+- [Finance](/finance/finance-desk)
 - [Sign in](/getting-started/sign-in)

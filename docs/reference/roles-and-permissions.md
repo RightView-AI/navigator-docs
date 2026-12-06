@@ -40,10 +40,10 @@ Navigator uses role-based access. Your administrator assigns a role when your ac
 | Reset MFA for a site editor | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Link a collection to a CTMS study | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Give users product modules | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Finance desk: import invoiceables, run reconciliation, approve or dismiss results, build billing rules | ✅ | ❌ | ✅ | ✅ | ✅ |
-| Finance desk: approve billing rules, **Sync now**, export the pilot report | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Finance: see billable items and billing rules, build billing rules, **Match items to rules**, change the study of a captured item | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Finance: **Approve rules**, **Export report**, **Export summary** | ❌ | ❌ | ❌ | ❌ | ✅ |
 
-The Finance rows apply only when your site has the Finance module and you have been given it. Platform administrators can also approve billing rules, use **Sync now**, and export the pilot report. See [Finance desk](/finance/finance-desk) and [Give a user modules](/admin/site-capacity-and-users#give-a-user-modules).
+The Finance rows apply only when your site has the Finance module and you have been given it. Platform administrators can also approve billing rules and export reports. See [Finance](/finance/finance-desk) and [Give a user modules](/admin/site-capacity-and-users#give-a-user-modules).
 
 ### Sponsor-side
 
@@ -52,13 +52,14 @@ The Finance rows apply only when your site has the Finance module and you have b
 | See collections and analytics for enrolled sites and studies | ✅ |
 | Stage documents and publish an amendment to enrolled sites | ✅ |
 | See other sponsors' studies, or sites that are not enrolled | ❌ |
-| Chat, upload, or use the main Navigator workspace | ❌ |
-| Finance desk | ❌ |
+| Chat about their own sponsor's data | ✅ |
+| Upload to a site, or use the site's chat and workspace | ❌ |
+| Finance | ❌ |
 
 ## Role descriptions
 
 ### User
-Standard site staff. Can chat, upload personal documents, save artifacts, and send answers to PI contacts. Adding contacts requires a site admin. Can use the Finance desk when the site has the Finance module.
+Standard site staff. Can chat, upload personal documents, save artifacts, and send answers to PI contacts. Adding contacts requires a site admin. Can use Finance when the site has the Finance module and the user has it.
 
 ### Medical Monitor
 Can chat and use the **My PI Inbox** to communicate with PIs. Does not see **Visits**, **Finance**, or **Users** in the sidebar. Sees only the studies that an administrator assigned. Cannot change clinical or finance data.
@@ -75,7 +76,7 @@ Manages study documents without full site-admin access. Can upload study documen
 Uploads and manages **confidential** documents that stay hidden from site administrators, and sets which members can see them. Can delete confidential documents only, not shared ones. Has no other site-admin powers. A platform administrator assigns this role.
 
 ### Site Admin
-Full control over the site's collections, artifacts, analytics, and PI contacts. Sees the site's [Audit Log](/admin/site-settings#audit-log). Can delete protocol documents, rename study collections, and set [collection or document access](/collections/manage-collections#restrict-collection-and-document-access) from **Manage** on a study collection. Sees all collections at the site, even with access restrictions. Confidential documents from a Private Editor stay hidden from Site Admins. Approves sponsor amendment schedule changes before they go to the CTMS. On the Finance desk, approves billing rules and exports the pilot report.
+Full control over the site's collections, artifacts, analytics, and PI contacts. Sees the site's [Audit Log](/admin/site-settings#audit-log). Can delete protocol documents, rename study collections, and set [collection or document access](/collections/manage-collections#restrict-collection-and-document-access) from **Manage** on a study collection. Sees all collections at the site, even with access restrictions. Confidential documents from a Private Editor stay hidden from Site Admins. Approves sponsor amendment schedule changes before they go to the CTMS. In Finance, approves billing rules and exports reports.
 
 ## Two-factor authentication
 
