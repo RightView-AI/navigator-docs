@@ -39,7 +39,7 @@ Capacity meters show usage against your site's plan limits:
 | **Documents** | **Add document** in **Study Documents**, for the selected study |
 | **Source documents** | **Visits → Source Quality Control** |
 
-- If your site is at its user limit, **Add user** is disabled. Navigator shows who to contact for more capacity.
+- If your site is at its user limit, **Add user** is disabled. Rightview shows who to contact for more capacity.
 - If a collection or your site is at a limit, the upload or create action is blocked. A message tells you who to contact.
 
 ## Export site data

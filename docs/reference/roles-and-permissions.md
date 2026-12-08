@@ -1,12 +1,12 @@
 ---
 sidebar_position: 1
-description: "What each Navigator role can do, and how to request an access change."
+description: "What each Rightview role can do, and how to request an access change."
 keywords: ["roles", "permissions", "access", "site administrator", "medical monitor", "sponsor", "private editor", "who can see", "can't see", "request access"]
 ---
 
 # Roles and permissions
 
-Navigator uses role-based access. Your administrator assigns a role when your account is created.
+Rightview uses role-based access. Your administrator assigns a role when your account is created.
 
 ## Role overview
 
@@ -65,9 +65,9 @@ Standard site staff. Can chat, upload personal documents, save artifacts, and se
 Can chat and use the **My PI Inbox** to communicate with PIs. Does not see **Visits**, **Finance**, or **Users** in the sidebar. Sees only the studies that an administrator assigned. Cannot change clinical or finance data.
 
 ### Sponsor Admin
-Sees only the sites and studies that an administrator enrolled for the sponsor. A site that is no longer enrolled drops out of the sponsor's views. Can stage documents and publish an amendment to the enrolled sites. Cannot use chat or upload documents in the main Navigator interface.
+Sees only the sites and studies that an administrator enrolled for the sponsor. A site that is no longer enrolled drops out of the sponsor's views. Can stage documents and publish an amendment to the enrolled sites. Cannot use chat or upload documents in the main Rightview interface.
 
-When a sponsor publishes an amendment, each enrolled site gets the documents as locked, sponsor-managed documents. If the amendment changes the visit schedule, Navigator stages the changes. Nothing is written to the site's CTMS until a site admin approves the changes.
+When a sponsor publishes an amendment, each enrolled site gets the documents as locked, sponsor-managed documents. If the amendment changes the visit schedule, Rightview stages the changes. Nothing is written to the site's CTMS until a site admin approves the changes.
 
 ### Site Editor
 Manages study documents without full site-admin access. Can upload study documents, add documents to a collection, and delete protocol documents. Cannot restrict access, rename collections, add site-wide documents, view Site Insights or the Audit Log, or invite users. A platform administrator assigns this role.
@@ -84,4 +84,4 @@ Platform administrator, Site Admin, Site Editor, Private Editor, Sponsor Admin, 
 
 ## Requesting access changes
 
-Contact your organization's Navigator administrator or email **support@rightview.ai**.
+Contact your organization's Rightview administrator or email **support@rightview.ai**.

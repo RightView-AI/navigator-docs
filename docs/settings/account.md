@@ -32,7 +32,7 @@ Your role shows at the bottom of the sidebar, under your email. Contact your adm
 
 A password change signs you out of your other devices and removes their trusted-device status. You stay signed in on this device.
 
-If you do not know your current password, click **Forgot your current password?** on the settings page. Navigator emails you a reset link.
+If you do not know your current password, click **Forgot your current password?** on the settings page. Rightview emails you a reset link.
 
 ## Sign out
 
@@ -44,4 +44,4 @@ Administrator, editor, and medical monitor accounts need an extra sign-in step. 
 
 ## Terms of Use
 
-The first time you sign in, or when the terms change, Navigator asks you to accept the **Terms of Use** before you continue. Medical monitors see **Terms of Use & Signature Agreement**. The login page links to the full **Terms of Service** and **Privacy Policy**.
+The first time you sign in, or when the terms change, Rightview asks you to accept the **Terms of Use** before you continue. Medical monitors see **Terms of Use & Signature Agreement**. The login page links to the full **Terms of Service** and **Privacy Policy**.

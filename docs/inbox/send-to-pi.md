@@ -23,13 +23,13 @@ You can send a chat answer to a **Principal Investigator (PI)** or another study
 
 The button changes to **Asked**. Click it again to see when and to whom you sent it. Click **View in Inbox** to open the item in **Notifications**.
 
-The **Contact** list shows only the contacts registered for the study of the answer. Navigator does not send to a contact that is not registered for the study.
+The **Contact** list shows only the contacts registered for the study of the answer. Rightview does not send to a contact that is not registered for the study.
 
 If the list is empty, the panel shows **No contacts for** and the study ID. Click **Manage contacts** to add a contact, or ask a site administrator.
 
 If the send fails, the panel shows an error such as **Could not send. Try again.** Click **Ask a Contact** again.
 
-Navigator sends the email from **research@rightview.ai**. If your account has a name, the "From" line shows it, for example *"Jane Doe (Your Site) via Rightview"*. The contact can see who sent the question.
+Rightview sends the email from **research@rightview.ai**. If your account has a name, the "From" line shows it, for example *"Jane Doe (Your Site) via Rightview"*. The contact can see who sent the question.
 
 :::tip Low-confidence answers
 If an answer is not fully supported by your documents, a note shows below it. Click **Not what you needed? Ask a contact** to send it to a contact.
@@ -41,10 +41,10 @@ When the contact answers, the button changes to **Answered**. The answer shows b
 
 | Label | Meaning |
 | --- | --- |
-| **Verified response** | The contact signed the answer in the app. Or the contact answered by email, and Navigator confirmed the sending email domain. |
-| **Response** | The contact answered by email, and Navigator could not confirm the sending domain. The answer is not verified. |
+| **Verified response** | The contact signed the answer in the app. Or the contact answered by email, and Rightview confirmed the sending email domain. |
+| **Response** | The contact answered by email, and Rightview could not confirm the sending domain. The answer is not verified. |
 
-Point at the label to read what Navigator checked.
+Point at the label to read what Rightview checked.
 
 The answer also shows as a card with the same label on the **Study Documents** page. For an email answer, the card says **Email response from** and the name of the contact. See [Manage collections](/collections/manage-collections).
 

@@ -1,7 +1,7 @@
 release:
   label: Release
   permalink: release
-  description: Navigator releases.
+  description: Rightview releases.
 
 hotfix:
   label: Hotfix

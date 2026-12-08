@@ -40,7 +40,7 @@ function BlogListPageContent(props: Props): ReactNode {
       <header className={styles.intro}>
         <h1>Changelog</h1>
         <p>
-          A history of Navigator releases. This page covers user-facing changes only. Each release
+          A history of Rightview releases. This page covers user-facing changes only. Each release
           has its own page: select a release, or <strong>Read more</strong>, for the full notes. For
           day-to-day how-tos, see the <Link to="/">User Guide</Link>. For future plans, see the <Link to="/roadmap">Roadmap</Link>.
         </p>

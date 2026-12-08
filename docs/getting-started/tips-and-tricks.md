@@ -6,14 +6,14 @@ keywords: ["tips", "prompts", "better answers", "PHI", "PII", "privacy", "patien
 
 # Tips & tricks
 
-Short pointers for getting more out of Navigator day to day.
+Short pointers for getting more out of Rightview day to day.
 
 ## Writing better prompts
 
 - **Be specific** - mention visit numbers, procedures, or document types when you know them.
 - **One topic per message** - break long multi-part questions into separate messages instead of stacking several questions in one.
 - **Pick the right study collection** - chat answers primarily use documents in the active collection, so confirm it in the sidebar before asking.
-- **Stay in the same conversation for follow-ups** - Navigator uses recent turns in the thread to interpret short follow-ups like *"What about exclusion criteria?"*. Starting a new chat loses that context.
+- **Stay in the same conversation for follow-ups** - Rightview uses recent turns in the thread to interpret short follow-ups like *"What about exclusion criteria?"*. Starting a new chat loses that context.
 - **Restate the key detail if a follow-up goes off-topic** - naming the visit, procedure, or document type again gets the conversation back on track.
 - **Check the citations** - every answer includes citation badges that link to the source documents. Open them to confirm the answer reflects what the source actually says before you rely on it. See [View citations](/chat/citations-and-sources#citations).
 
@@ -30,13 +30,13 @@ When numbers are easier to read as a picture, ask for one, for example *Show sub
 
 ## Don't enter PHI or PII
 
-Don't type protected health information or personally identifiable patient data into chat messages or uploaded documents. The message box shows the same reminder. Navigator's AI can occasionally generate incorrect information - use professional judgment on any answer.
+Don't type protected health information or personally identifiable patient data into chat messages or uploaded documents. The message box shows the same reminder. Rightview's AI can occasionally generate incorrect information - use professional judgment on any answer.
 
 ## Uploads take a few minutes - you don't need to refresh
 
-After you create a collection or add files, Navigator processes them in the background. This commonly takes several minutes, longer for large files or collections with many documents.
+After you create a collection or add files, Rightview processes them in the background. This commonly takes several minutes, longer for large files or collections with many documents.
 
-You don't need to keep the **Study Documents** page open or refresh it. Navigator checks the status automatically, even if you go to another page and come back.
+You don't need to keep the **Study Documents** page open or refresh it. Rightview checks the status automatically, even if you go to another page and come back.
 
 - On the **Study Documents** page, a status line shows the progress, for example *Uploading document 2 of 5*. Each document shows in the list when it finishes.
 - In the chat study list, a new collection shows **Creating…** and the number of pages processed. You can select the collection when processing ends.

@@ -73,7 +73,7 @@ Only the creator of an artifact and platform administrators can edit it.
 
 The editor toolbar has table controls.
 
-1. To add a table, put the cursor where you want it and click **Insert table**. Navigator adds a table with three rows and three columns. The first row is the header row.
+1. To add a table, put the cursor where you want it and click **Insert table**. Rightview adds a table with three rows and three columns. The first row is the header row.
 2. Click in a table cell. The **Row** and **Column** controls show in the toolbar.
 3. Use **Add row above**, **Add row below**, or **Delete row** to change rows.
 4. Use **Add column left**, **Add column right**, or **Delete column** to change columns.
@@ -99,7 +99,7 @@ Only the creator of an artifact and platform administrators can delete it.
 1. Click the **...** menu on the card.
 2. Click **Delete**.
 
-Navigator deletes the artifact right away. There is no confirmation step.
+Rightview deletes the artifact right away. There is no confirmation step.
 
 ## Related guides
 
