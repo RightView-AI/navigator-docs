@@ -24,7 +24,7 @@ Only site administrators and administrators can add, edit, or remove contacts. O
 4. Select the **Role**: **Medical Monitor**, **PI**, **CRA**, **MSL**, **Support**, or **Other**. The default is **PI**.
 5. Click **Add Contact**.
 
-The contact is registered for the study that was active when you added it. The first time an email address is added as a contact, Navigator sends that person a welcome email.
+The contact is registered for the study that was active when you added it. The first time an email address is added as a contact, Rightview sends that person a welcome email.
 
 ## Find a contact
 
@@ -37,4 +37,4 @@ Hover over the contact. Click the pencil icon to edit the contact, then click **
 
 ## Use contacts in chat
 
-When you click **Ask a Contact** on a chat answer, the list shows only the contacts registered for the active study. Navigator does not send to a contact from a different study. If no contacts show, ask a site administrator to add them. See [Send answers to a PI](/inbox/send-to-pi).
+When you click **Ask a Contact** on a chat answer, the list shows only the contacts registered for the active study. Rightview does not send to a contact from a different study. If no contacts show, ask a site administrator to add them. See [Send answers to a PI](/inbox/send-to-pi).

@@ -1,12 +1,12 @@
 ---
 sidebar_position: 2
-description: "Find your way around Navigator: sidebar, study collection picker, and views."
+description: "Find your way around Rightview: sidebar, study collection picker, and views."
 keywords: ["sidebar", "menu", "study picker", "collection picker", "layout", "mobile", "where is", "navigate", "settings link"]
 ---
 
 # Navigate the app
 
-After you sign in, the main **Chat** view opens. The sidebar on the left gives you access to the rest of Navigator.
+After you sign in, the main **Chat** view opens. The sidebar on the left gives you access to the rest of Rightview.
 
 ## Study collection picker
 
@@ -27,7 +27,7 @@ The **Workspace** section of the sidebar has these items. Some items show only f
 | **Insights** | See usage analytics and topic insights. See [Insights and Audit Log](/admin/site-settings). | Site administrators and platform administrators |
 | **Audit Log** | See the recorded actions at your site, including failed sign-ins. See [Audit Log](/admin/site-settings#audit-log). | Site administrators |
 | **Help** | Open this user guide in a new tab. | Everyone |
-| **Get the Chrome extension** | Open the Chrome Web Store page for the Navigator extension. It shows until the extension is installed. See [Use Navigator in Chrome](/extension/chrome-extension). | Everyone, until the extension is installed |
+| **Get the Chrome extension** | Open the Chrome Web Store page for the Rightview extension. It shows until the extension is installed. See [Use Rightview in Chrome](/extension/chrome-extension). | Everyone, until the extension is installed |
 
 **Visits** shows only when your site has at least one of these modules: Schedule of Assessments, Patients, or Source Quality Control. Each tab in **Visits** shows only when its module is on.
 
@@ -67,7 +67,7 @@ On small screens, tap the **menu** icon (☰) in the top-left to open the sideba
 
 Platform administrators see a **Management** section with a **Platform** link, and a list to view the app as another role, for example **Site admin**.
 
-Sponsor administrators do not use the main workspace. After sign-in, Navigator opens the sponsor page. It lists the sponsor's collections at enrolled sites. The **Management** section has a **Sponsor** link back to that page.
+Sponsor administrators do not use the main workspace. After sign-in, Rightview opens the sponsor page. It lists the sponsor's collections at enrolled sites. The **Management** section has a **Sponsor** link back to that page.
 
 Site administrators manage collection access from **Manage** on a study collection. See [Restrict collection and document access](/collections/manage-collections#restrict-collection-and-document-access).
 

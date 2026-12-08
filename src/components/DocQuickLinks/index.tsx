@@ -11,7 +11,7 @@ const LINKS: QuickLink[] = [
   {
     to: '/changelog',
     label: "What's new",
-    description: 'Highlights from the latest Navigator release',
+    description: 'Highlights from the latest Rightview release',
   },
   {
     to: '/collections/upload-documents',

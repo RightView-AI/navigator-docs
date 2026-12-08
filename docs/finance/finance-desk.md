@@ -1,12 +1,12 @@
 ---
 sidebar_position: 1
-description: "See the billable work Navigator finds in source records, and build and approve the billing rules that price it."
+description: "See the billable work Rightview finds in source records, and build and approve the billing rules that price it."
 keywords: ["finance", "billing", "billable", "billing rules", "budget", "CTA", "patients", "passive capture", "invoice capture", "export", "money", "unbilled"]
 ---
 
 # Finance: billable items and billing rules
 
-**Finance** shows the billable work that Navigator finds for one study. Navigator reads patient source documents in Source QC and the pages that [passive capture](/extension/passive-capture) saves. It matches each item to the study's approved billing rules. The rules give the amount.
+**Finance** shows the billable work that Rightview finds for one study. Rightview reads patient source documents in Source QC and the pages that [passive capture](/extension/passive-capture) saves. It matches each item to the study's approved billing rules. The rules give the amount.
 
 ## Who can use Finance
 
@@ -38,16 +38,16 @@ Click **Source QC, page N** or **Captured page** under an item to see the page i
 ### Fix the study of a captured item
 
 - **Change study** - click it on a passive capture item, choose the correct study, and click **Move**.
-- **Pages that need a study** - shows above the list when Navigator cannot tell the study of a saved page. Click **This study** or **Not this study**.
+- **Pages that need a study** - shows above the list when Rightview cannot tell the study of a saved page. Click **This study** or **Not this study**.
 
 ## Build billing rules
 
 1. Upload the CTA or budget to the study.
 2. On the **Billing rules** tab, click **Build rules from budget** (or **Rebuild from budget**).
-3. Tick the files to read. Navigator ticks the likely files for you.
+3. Tick the files to read. Rightview ticks the likely files for you.
 4. Click **Build rules**.
 
-Navigator saves a draft. A Site Admin then clicks **Approve rules**. Amounts come only from approved rules.
+Rightview saves a draft. A Site Admin then clicks **Approve rules**. Amounts come only from approved rules.
 
 After you change the rules, click **Match items to rules** to match the study's items again. New items are matched without this step.
 

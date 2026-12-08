@@ -1,12 +1,12 @@
 ---
 sidebar_position: 1
-description: "Ask Navigator a question in chat and get an answer with citations from your study documents."
+description: "Ask Rightview a question in chat and get an answer with citations from your study documents."
 keywords: ["chat", "ask", "question", "prompt", "follow-up", "past conversations", "history", "CTMS", "search documents"]
 ---
 
 # Ask questions in chat
 
-Chat is the core of Navigator. You ask a question in plain language. Navigator searches your study documents and gives an answer with citations.
+Chat is the core of Rightview. You ask a question in plain language. Rightview searches your study documents and gives an answer with citations.
 
 ## Before you start
 
@@ -20,17 +20,17 @@ Chat is the core of Navigator. You ask a question in plain language. Navigator s
 2. Type your question, for example: *What are the inclusion criteria for Visit 2?*
 3. Press **Enter** or click the send button. To add a new line without sending, press **Shift+Enter**.
 
-While Navigator works, a **Working** panel shows each step as a chip, for example a search of the trial documents. The chip of the current step shows a spinner. A completed step shows a check mark. See [View Flow](/chat/citations-and-sources#view-flow).
+While Rightview works, a **Working** panel shows each step as a chip, for example a search of the trial documents. The chip of the current step shows a spinner. A completed step shows a check mark. See [View Flow](/chat/citations-and-sources#view-flow).
 
 To stop the answer early, click the send button again. It now shows a stop icon.
 
-If you leave the page while Navigator answers, your question stays. The answer fills in when it is ready.
+If you leave the page while Rightview answers, your question stays. The answer fills in when it is ready.
 
-You can type your next question while Navigator answers. Press **Enter**. The message box shows **queued**, and Navigator sends the question when the current answer ends.
+You can type your next question while Rightview answers. Press **Enter**. The message box shows **queued**, and Rightview sends the question when the current answer ends.
 
-The answer text shows while Navigator writes it. Answers can include tables, nested lists, formatted math formulas, and [charts and visual blocks](#charts-and-visual-blocks).
+The answer text shows while Rightview writes it. Answers can include tables, nested lists, formatted math formulas, and [charts and visual blocks](#charts-and-visual-blocks).
 
-When an answer needs several searches, Navigator runs independent searches at the same time. If the model is slow to start, Navigator sends a second request and uses the first reply.
+When an answer needs several searches, Rightview runs independent searches at the same time. If the model is slow to start, Rightview sends a second request and uses the first reply.
 
 ## Questions on CTMS data
 
@@ -43,7 +43,7 @@ Where your site connects a CTMS that supports it, chat can answer from live CTMS
 
 These answers are read-only. Chat does not answer or close a query, and it does not change a payment. When you select a study, chat reads only that study. To ask about another study, select it first. Invoice and payment questions need the Finance module.
 
-If a user has limited access to studies, and Navigator cannot reach the CTMS to check a patient's study, chat does not show the EHR record of that patient. Chat says that it could not reach the CTMS.
+If a user has limited access to studies, and Rightview cannot reach the CTMS to check a patient's study, chat does not show the EHR record of that patient. Chat says that it could not reach the CTMS.
 
 When you ask chat to build or save a Schedule of Assessments, chat never replaces an approved schedule by itself. It asks you to confirm first.
 
@@ -62,7 +62,7 @@ When you click **Copy message**, each block is copied as a table. See [Copy an a
 
 ## Questions on site Insights
 
-Site administrators can ask chat about how their site uses Navigator. Chat answers from the same data as the **Insights** page. For example, ask:
+Site administrators can ask chat about how their site uses Rightview. Chat answers from the same data as the **Insights** page. For example, ask:
 
 - *How many questions did coordinators ask about dosing last month?*
 - *What is our escalation rate?*
@@ -88,7 +88,7 @@ Check a question after you ask it. Click a tag to mark the answer. When you mark
 
 Your check marks and tags are not saved. They reset when you open the script again. They are not copied with the script.
 
-Navigator saves each call script as an artifact. A **Created artifact:** link shows below the answer, and the **Save** button shows **Saved**. The saved artifact opens in the same view.
+Rightview saves each call script as an artifact. A **Created artifact:** link shows below the answer, and the **Save** button shows **Saved**. The saved artifact opens in the same view.
 
 ## Medication pre-screening reference
 
@@ -100,11 +100,11 @@ Ask chat to build a medication reference for the selected study, for example *Bu
 - **Scheduling notes** - the drugs with the longest lead time first.
 - **Sources** - the study documents that the reference uses.
 
-All drugs, rules, and washouts come from your study documents. When the documents do not give a generic name or a drug class, Navigator looks it up on the web. A value from the web is marked with **†** and listed under **Web references**. Verify these values before you use them.
+All drugs, rules, and washouts come from your study documents. When the documents do not give a generic name or a drug class, Rightview looks it up on the web. A value from the web is marked with **†** and listed under **Web references**. Verify these values before you use them.
 
 If the study documents name no required or prohibited medications, chat says so and does not build a reference.
 
-Navigator saves each reference as an artifact, named for example **ABC-123 Medication Pre-Screening Reference**. A **Created artifact:** link shows below the answer, and the **Save** button shows **Saved**.
+Rightview saves each reference as an artifact, named for example **ABC-123 Medication Pre-Screening Reference**. A **Created artifact:** link shows below the answer, and the **Save** button shows **Saved**.
 
 ## Pre-screening in chat
 
@@ -126,7 +126,7 @@ Click a criterion to show or hide its reasoning, the quote from the patient reco
 
 ## Past conversations
 
-Navigator saves each chat in the chat history list next to the chat.
+Rightview saves each chat in the chat history list next to the chat.
 
 - Click a chat to open it again.
 - Click **New chat** to start a new chat. You can also click **Chat** in the sidebar.
@@ -134,7 +134,7 @@ Navigator saves each chat in the chat history list next to the chat.
 
 ## Follow-up questions
 
-In the same chat, you can ask short follow-up questions. For example, after a question about inclusion criteria, ask *"What about exclusion criteria?"* Navigator uses the recent messages to understand the follow-up.
+In the same chat, you can ask short follow-up questions. For example, after a question about inclusion criteria, ask *"What about exclusion criteria?"* Rightview uses the recent messages to understand the follow-up.
 
 For best results:
 

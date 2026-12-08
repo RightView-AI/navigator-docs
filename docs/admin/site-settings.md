@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Insights & Audit Log
-description: "See how your site uses Navigator with Insights analytics and the Audit Log."
+description: "See how your site uses Rightview with Insights analytics and the Audit Log."
 keywords: ["insights", "analytics", "usage", "reports", "dashboard", "sponsor admin", "audit log"]
 ---
 
@@ -9,7 +9,7 @@ keywords: ["insights", "analytics", "usage", "reports", "dashboard", "sponsor ad
 
 Site administrators have two sidebar items that other site staff do not see:
 
-- **Insights** shows how your site uses Navigator.
+- **Insights** shows how your site uses Rightview.
 - **Audit Log** lists the recorded actions at your site.
 
 Collection and document access are managed separately, from each collection's **Manage** dialog. See [Restrict collection and document access](/collections/manage-collections#restrict-collection-and-document-access).
@@ -50,15 +50,15 @@ Each row shows the **Time**, **User**, **Action**, **Record type**, and **Outcom
 
 ### Failed sign-ins
 
-A failed sign-in shows as **Sign-in failed**. If the email belongs to a user at your site, the entry shows in your Audit Log. A failed sign-in with an email that Navigator does not know goes to platform administrators only.
+A failed sign-in shows as **Sign-in failed**. If the email belongs to a user at your site, the entry shows in your Audit Log. A failed sign-in with an email that Rightview does not know goes to platform administrators only.
 
 ### Export the Audit Log
 
-Click **Export CSV** to download the filtered list as a CSV file. The export holds up to 5,000 entries, newest first. If more entries match, Navigator says so. Narrow the filters to export the rest.
+Click **Export CSV** to download the filtered list as a CSV file. The export holds up to 5,000 entries, newest first. If more entries match, Rightview says so. Narrow the filters to export the rest.
 
 ## Sponsor Insights
 
-Sponsor administrators see sponsor-scoped **Insights** and protocol lists. They do not upload documents or use chat in the main Navigator workspace.
+Sponsor administrators see sponsor-scoped **Insights** and protocol lists. They do not upload documents or use chat in the main Rightview workspace.
 
 ## Related guides
 

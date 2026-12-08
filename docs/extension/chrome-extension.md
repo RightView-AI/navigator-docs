@@ -1,34 +1,34 @@
 ---
 sidebar_position: 2
-description: "Use Navigator in Chrome: chat, Source QC, EDC cross-check, pre-screening, and invoice capture next to the page you work on."
+description: "Use Rightview in Chrome: chat, Source QC, EDC cross-check, pre-screening, and invoice capture next to the page you work on."
 keywords: ["Chrome", "extension", "side panel", "browser", "EDC", "EMR", "source QC", "cross-check", "pre-screening", "invoice capture", "local file", "file URLs", "install", "toolbar"]
 ---
 
-# Use Navigator in Chrome (side-panel extension)
+# Use Rightview in Chrome (side-panel extension)
 
-The **Rightview Navigator** Chrome extension shows Navigator in a side panel next to the page you work on, for example your EDC, a source document, or a screening record. It is the same Navigator as in the browser. Use it to ask questions, run Source QC, compare source data with the EDC, or pre-screen a patient without leaving the other system.
+The **Rightview** Chrome extension shows Rightview in a side panel next to the page you work on, for example your EDC, a source document, or a screening record. It is the same Rightview as in the browser. Use it to ask questions, run Source QC, compare source data with the EDC, or pre-screen a patient without leaving the other system.
 
 ## Install
 
-1. In **Google Chrome**, open the [Rightview Navigator listing on the Chrome Web Store](https://chromewebstore.google.com/detail/abailmienbplhpgipgbdgendbdfpaeak).
+1. In **Google Chrome**, open the [Rightview listing on the Chrome Web Store](https://chromewebstore.google.com/detail/abailmienbplhpgipgbdgendbdfpaeak).
 2. Click **Add to Chrome**, then **Add extension**.
-3. (Optional) Click the puzzle-piece icon in the toolbar and pin **Rightview Navigator**.
+3. (Optional) Click the puzzle-piece icon in the toolbar and pin **Rightview**.
 
 Chrome updates the extension automatically.
 
-### Install reminder in Navigator
+### Install reminder in Rightview
 
-Navigator shows a small **Get the Navigator extension** notice in the bottom-right corner when all of these are true: you use Chrome (or another Chromium browser such as Edge) on a computer, the extension is not installed there, and you signed in and accepted the terms. Click **Install** to open the Chrome Web Store listing, or **Not now** or the **X** to close it. It shows one time per user and does not come back on another computer or browser. It never shows in the side panel, on a phone or tablet, or in Safari or Firefox.
+Rightview shows a small **Get the Rightview extension** notice in the bottom-right corner when all of these are true: you use Chrome (or another Chromium browser such as Edge) on a computer, the extension is not installed there, and you signed in and accepted the terms. Click **Install** to open the Chrome Web Store listing, or **Not now** or the **X** to close it. It shows one time per user and does not come back on another computer or browser. It never shows in the side panel, on a phone or tablet, or in Safari or Firefox.
 
 After the first install, Chrome opens the [Welcome page](/extension/welcome) with steps to pin the extension, sign in, and turn on access to local files. To see it again, right-click the toolbar icon and select **Setup help**.
 
 ## Open the panel and sign in
 
 1. Click the toolbar icon, or press **Alt+Shift+R**. The panel opens on the right.
-2. If you are not signed in, sign in with your Navigator account. The extension has no separate account.
+2. If you are not signed in, sign in with your Rightview account. The extension has no separate account.
 3. The panel opens to chat for one study collection. Use the collection picker at the top to change it.
 
-The panel shares your session with [sites.rightview.ai](https://sites.rightview.ai). After 60 minutes with no activity, Navigator signs you out. This is a PHI requirement, and you cannot extend it.
+The panel shares your session with [sites.rightview.ai](https://sites.rightview.ai). After 60 minutes with no activity, Rightview signs you out. This is a PHI requirement, and you cannot extend it.
 
 ## Panel views
 
@@ -51,12 +51,12 @@ Each view except Chat shows a **Study** picker at the top. To start a run from t
 
 ## Chat
 
-Chat in the panel works like chat in the main app. See [Ask questions in chat](/chat/asking-questions). Each question in the panel also sends the visible text of the active tab, so you can ask about the page you are on. Navigator uses the page only when the question is about it. For example: *"Does this record meet Visit 2 requirements?"* Two controls are specific to the panel:
+Chat in the panel works like chat in the main app. See [Ask questions in chat](/chat/asking-questions). Each question in the panel also sends the visible text of the active tab, so you can ask about the page you are on. Rightview uses the page only when the question is about it. For example: *"Does this record meet Visit 2 requirements?"* Two controls are specific to the panel:
 
-- **Open the full Rightview app** - the arrow icon at the top. It opens Navigator in a new tab.
-- **Sign out** - the icon at the top. Navigator asks **Sign out of Rightview?** Click **Sign out** to confirm. A capture in progress in the panel stops.
+- **Open the full Rightview app** - the arrow icon at the top. It opens Rightview in a new tab.
+- **Sign out** - the icon at the top. Rightview asks **Sign out of Rightview?** Click **Sign out** to confirm. A capture in progress in the panel stops.
 
-When an answer is a pre-screening call script, the panel shows it in sections, for example **EMR Review**, **Medication Quick Reference**, **Call Script**, **If the candidate passes**, **FAQ**, and **Sources**. You can tick the review items and questions as you go. Navigator does not save the ticks, and they reset when you open the script again.
+When an answer is a pre-screening call script, the panel shows it in sections, for example **EMR Review**, **Medication Quick Reference**, **Call Script**, **If the candidate passes**, **FAQ**, and **Sources**. You can tick the review items and questions as you go. Rightview does not save the ticks, and they reset when you open the script again.
 
 > Do not enter protected personal or patient identifiers (PHI/PII) into chat. AI can sometimes give incorrect information. Always use your professional judgement.
 
@@ -75,11 +75,11 @@ Source QC reviews a source document against the ALCOA+ dimensions and the protoc
 1. Open the source document in a browser tab, for example a page in your EDC.
 2. In the rail, select **Source QC** and click **Capture screen and PDFs**.
 3. The extension captures the full page of the active tab. Chrome shows a "started debugging this browser" banner until the capture finishes.
-4. Navigator analyzes the capture. The panel shows each finding as a **Flag** or a **Note**, or **No issues found**. Click **Capture again** to repeat the run.
+4. Rightview analyzes the capture. The panel shows each finding as a **Flag** or a **Note**, or **No issues found**. Click **Capture again** to repeat the run.
 
-Navigator also saves the capture in **Visits → Source Quality Control**, where you can see all findings, add comments, and mark issues resolved. Click **Open in Rightview** to go there.
+Rightview also saves the capture in **Visits → Source Quality Control**, where you can see all findings, add comments, and mark issues resolved. Click **Open in Rightview** to go there.
 
-A PDF or image that you open directly in its own tab is captured as the original file, and Navigator checks every page of the PDF. For a PDF from your computer, first turn on [access to local files](#allow-access-to-local-files). Then open the PDF in a Chrome tab and run as usual. This works for Source QC, the source tab in Cross-check with EDC, and Pre-screening. If the PDF is inside another page, the extension cannot get the file, and the panel shows **This tab is a PDF**. Upload that PDF to Navigator directly.
+A PDF or image that you open directly in its own tab is captured as the original file, and Rightview checks every page of the PDF. For a PDF from your computer, first turn on [access to local files](#allow-access-to-local-files). Then open the PDF in a Chrome tab and run as usual. This works for Source QC, the source tab in Cross-check with EDC, and Pre-screening. If the PDF is inside another page, the extension cannot get the file, and the panel shows **This tab is a PDF**. Upload that PDF to Rightview directly.
 
 ### Auto-review
 
@@ -87,8 +87,8 @@ Auto-review checks many visits in one run. It shows only when your site has an e
 
 1. In eClinPro, open the study's subject list.
 2. In the **Source QC** view, click **Run auto-review**.
-3. Navigator checks the visits from the last 30 days that it has not checked yet. Keep the panel open until the upload ends.
-4. Navigator emails you a report that lists what to review first.
+3. Rightview checks the visits from the last 30 days that it has not checked yet. Keep the panel open until the upload ends.
+4. Rightview emails you a report that lists what to review first.
 
 Open past runs in **Visits → Source Quality Control**, on the **Runs** tab.
 
@@ -98,7 +98,7 @@ Subject review checks all the records of one subject. It shows only when your si
 
 1. In eClinPro, open the subject's page.
 2. In the **Source QC** view, click **Review this subject**.
-3. Navigator checks the subject's documents, medications, adverse events, consent and visits.
+3. Rightview checks the subject's documents, medications, adverse events, consent and visits.
 4. The panel lists each issue, with a link to the full report.
 
 If the panel shows **Wrong study?**, pick the right study and review the subject again. Open past reviews in **Visits → Source Quality Control**, on the **Runs** tab.
@@ -124,9 +124,9 @@ Each field in the result shows its **EDC** value, its **Source** value, and a ve
 | **Missing in EDC** | The source has a value, but the EDC does not. |
 | **Missing in source** | The EDC has a value, but the source does not. |
 
-A summary line shows the number of fields compared, mismatches, and missing values. Navigator saves the comparison on the document's Source QC record, in the **Source data verification** section of the document in the main app. Click **Open in Rightview** to go there, or **New cross-check** to compare again.
+A summary line shows the number of fields compared, mismatches, and missing values. Rightview saves the comparison on the document's Source QC record, in the **Source data verification** section of the document in the main app. Click **Open in Rightview** to go there, or **New cross-check** to compare again.
 
-If you set **EDC tab (optional)** to **None — just capture the source**, the button becomes **Capture source** and Navigator uploads the source for Source QC only. The panel shows **Source captured** when it is done.
+If you set **EDC tab (optional)** to **None — just capture the source**, the button becomes **Capture source** and Rightview uploads the source for Source QC only. The panel shows **Source captured** when it is done.
 
 ## Pre-screening
 
@@ -136,7 +136,7 @@ Pre-screening checks a patient record against the inclusion and exclusion criter
   <source src="/video/prescreening-explainer.mp4" type="video/mp4" />
 </video>
 
-1. Open the patient record in a browser tab, for example in your EMR. It can be a web page or a PDF. For a PDF from your computer, first turn on [access to local files](#allow-access-to-local-files). A PDF inside another page cannot be read, so open it in its own tab or upload it to Navigator.
+1. Open the patient record in a browser tab, for example in your EMR. It can be a web page or a PDF. For a PDF from your computer, first turn on [access to local files](#allow-access-to-local-files). A PDF inside another page cannot be read, so open it in its own tab or upload it to Rightview.
 2. In the rail, select **Screening** and click **Check eligibility**.
 3. The panel shows each step and a check mark as it ends. Click **Cancel** to stop.
 4. Read the result. Click **Check again** to run it again.
@@ -186,7 +186,7 @@ Save page saves the text of the active tab as a shared document in the study. Al
 
 ## Page suggestions
 
-When a page looks like a source document, a patient record, or a CTMS invoice page, a small round logo (teal and blue, with a check mark) shows in the bottom-right corner of the page. The extension reads the page on your computer only and sends nothing to Navigator until you click the logo.
+When a page looks like a source document, a patient record, or a CTMS invoice page, a small round logo (teal and blue, with a check mark) shows in the bottom-right corner of the page. The extension reads the page on your computer only and sends nothing to Rightview until you click the logo.
 
 - Point at the logo to see the suggestion: **Run Source QC**, **Check eligibility**, or **Capture invoices**.
 - Click the logo, or press **Alt+Shift+Y**, to open the panel and start that run for your study.
@@ -203,9 +203,9 @@ The extension suggests only the views your account can open. For example, a medi
 
 - **The panel is blank or does not load chat** - Your session may have timed out. Close the panel and open it again. If the problem continues, contact your Rightview administrator.
 - **A view is not in the icon rail** - An administrator did not enable that module for your site.
-- **Source QC shows "This tab is a PDF"** - Upload the PDF to Navigator directly. See [Source Quality Control](/visits/overview#source-quality-control).
+- **Source QC shows "This tab is a PDF"** - Upload the PDF to Rightview directly. See [Source Quality Control](/visits/overview#source-quality-control).
 - **The capture fails on a local file** - See [Allow access to local files](#allow-access-to-local-files).
-- **Navigator captured the wrong page** - Source QC, Pre-screening, Invoice capture, and Save page use the active tab. Make sure the correct tab is active first. Cross-check with EDC uses the tabs you select.
+- **Rightview captured the wrong page** - Source QC, Pre-screening, Invoice capture, and Save page use the active tab. Make sure the correct tab is active first. Cross-check with EDC uses the tabs you select.
 - **No page suggestions show** - Open the panel and sign in first. Suggestions show only for views your account can open. Also check that the toolbar icon does not show **OFF**. If you updated the extension, reload the page.
 - **Cross-check with EDC shows no tabs** - Open the source and EDC pages in normal browser tabs. Click the back arrow, then select **EDC check** again.
 
@@ -216,7 +216,7 @@ A tab can show a **local file**, for example a PDF, PNG, or HTML file from your 
 If it is off, a capture on a local file fails or shows *"This is a local file. Turn on "Allow access to file URLs"..."*. To turn it on:
 
 1. Open **`chrome://extensions`** (type it in the address bar).
-2. Find **Rightview Navigator** and click **Details**.
+2. Find **Rightview** and click **Details**.
 3. Turn on **Allow access to file URLs**.
 4. Reload the tab with your file, or close and reopen the file.
 

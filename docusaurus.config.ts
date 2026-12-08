@@ -3,8 +3,8 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  title: 'Navigator Help',
-  tagline: 'Help center for clinical research teams using Navigator',
+  title: 'Rightview Help',
+  tagline: 'Help center for clinical research teams using Rightview',
   favicon: 'img/rightview-square.png',
 
   future: {
@@ -49,7 +49,7 @@ const config: Config = {
           routeBasePath: 'changelog',
           blogTitle: 'Changelog',
           blogDescription:
-            'A history of Navigator releases, with the user-facing changes in each one.',
+            'A history of Rightview releases, with the user-facing changes in each one.',
           blogSidebarTitle: 'All releases',
           blogSidebarCount: 'ALL',
           postsPerPage: 'ALL',
@@ -114,7 +114,7 @@ const config: Config = {
         },
         {
           href: 'https://sites.rightview.ai',
-          label: 'Open Navigator',
+          label: 'Open Rightview',
           position: 'right',
           className: 'navbar-cta-button',
         },
@@ -123,7 +123,7 @@ const config: Config = {
     footer: {
       style: 'dark',
       links: [
-        {label: 'Open Navigator', href: 'https://sites.rightview.ai'},
+        {label: 'Open Rightview', href: 'https://sites.rightview.ai'},
         {label: 'Get the Extension', href: 'https://chromewebstore.google.com/detail/abailmienbplhpgipgbdgendbdfpaeak'},
         {label: 'Changelog', to: '/changelog'},
         {label: 'Roadmap', to: '/roadmap'},

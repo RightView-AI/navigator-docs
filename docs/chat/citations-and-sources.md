@@ -6,11 +6,11 @@ keywords: ["citation", "source", "reference", "evidence", "PubMed", "regulatory"
 
 # Citations, sources, and View Flow
 
-Each chat answer shows where it came from. Use citations to check one reference, **View Sources** to see all of them, and **View Flow** to see the steps Navigator took.
+Each chat answer shows where it came from. Use citations to check one reference, **View Sources** to see all of them, and **View Flow** to see the steps Rightview took.
 
 ## Citations
 
-Each chat answer includes citations. A citation points to the passage that Navigator used. Use citations to check an answer against your documents.
+Each chat answer includes citations. A citation points to the passage that Rightview used. Use citations to check an answer against your documents.
 
 ### Inline citation badges
 
@@ -34,7 +34,7 @@ The preview panel opens on the right. It shows:
 
 1. The document type and the file name. Click the file name to open the file.
 2. **Document Preview** - for a PDF, a viewer that can go to the cited page.
-3. **Cited Text** - the passage that Navigator used.
+3. **Cited Text** - the passage that Rightview used.
 
 To close the panel, click the **X**.
 
@@ -44,15 +44,15 @@ When a document has more than one version, its citations show the version, for e
 
 ### Math in answers
 
-Navigator shows math formulas as formatted math, for example dose calculations.
+Rightview shows math formulas as formatted math, for example dose calculations.
 
 ### Copy an answer with citations
 
-Below the answer, click **Copy message**. Navigator copies the answer text and a list of its sources. The button shows **Copied**. You can paste it into notes or an email. Charts, timelines, stats, and comparisons are copied as tables.
+Below the answer, click **Copy message**. Rightview copies the answer text and a list of its sources. The button shows **Copied**. You can paste it into notes or an email. Charts, timelines, stats, and comparisons are copied as tables.
 
 ## All sources
 
-For each chat answer, you can open a sources panel. The panel shows every document passage, external reference, and regulatory citation that Navigator used for the answer.
+For each chat answer, you can open a sources panel. The panel shows every document passage, external reference, and regulatory citation that Rightview used for the answer.
 
 ### Open the sources panel
 
@@ -96,16 +96,16 @@ Click the **X** at the top of the panel. Your conversation does not change.
 
 ## View Flow
 
-**View Flow** shows the steps that Navigator used to make an answer. You do not need to read technical logs.
+**View Flow** shows the steps that Rightview used to make an answer. You do not need to read technical logs.
 
 ### Watch an answer take shape
 
-While Navigator works on an answer, a **Working** panel shows above the answer. Each step shows as a chip with a name and a short description, for example a search of the trial documents. The panel shows the number of steps.
+While Rightview works on an answer, a **Working** panel shows above the answer. Each step shows as a chip with a name and a short description, for example a search of the trial documents. The panel shows the number of steps.
 
 - The current step shows a spinner.
 - A completed step shows a check mark.
 
-Navigator does not show its raw reasoning text.
+Rightview does not show its raw reasoning text.
 
 When the answer is complete, the panel collapses to one line, for example **Thought for 12s**.
 
@@ -120,10 +120,10 @@ If **View Flow** does not show, the answer has no flow details.
 
 The **Analysis Flow** panel opens on the right. It can include these sections:
 
-- **Agent Routing** - how Navigator sent your question to the correct assistant.
-- **Workflow Selected** - the special workflow that Navigator used, if any.
-- **Connected Systems** - the connected systems that Navigator used, if any.
-- **Steps Taken** - the steps that Navigator did to make the answer.
+- **Agent Routing** - how Rightview sent your question to the correct assistant.
+- **Workflow Selected** - the special workflow that Rightview used, if any.
+- **Connected Systems** - the connected systems that Rightview used, if any.
+- **Steps Taken** - the steps that Rightview did to make the answer.
 
 Use View Flow to train staff, to review complex questions, or to confirm that the correct study was used.
 

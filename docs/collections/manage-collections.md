@@ -20,7 +20,7 @@ The study you select here is also the active study in the sidebar's **Study coll
 The page address includes the current view (for example `?view=collections`), so a refresh or a shared link opens the same view.
 :::
 
-When you return to the Navigator tab or window, the document list refreshes. A page you saved with **Save page** in the Chrome extension then shows without a page refresh.
+When you return to the Rightview tab or window, the document list refreshes. A page you saved with **Save page** in the Chrome extension then shows without a page refresh.
 
 ## Find an item
 
@@ -68,7 +68,7 @@ Click the **...** menu on a card. The actions depend on your role and the item.
 
 Sponsor-managed documents have no **Amend**, **Rename**, or **Delete**. Only the sponsor can change them. On a personal document, you see **Download**, and **Delete** if you uploaded it. On a confidential document, members see **Manage access** and **Delete**, and there is no **Download**.
 
-**Delete** asks you to confirm before it removes a document, a contact answer, or an artifact. You cannot undo it. When you delete the current version of a document, Navigator also deletes its earlier versions. The dialog says so.
+**Delete** asks you to confirm before it removes a document, a contact answer, or an artifact. You cannot undo it. When you delete the current version of a document, Rightview also deletes its earlier versions. The dialog says so.
 
 A document opens in a preview. PDFs, images, Word (.docx), Markdown, and CSV files show in the preview. A text file (.txt) has **Download** only.
 
@@ -96,9 +96,9 @@ If your site has a CTMS, link each collection to its CTMS study. **Patients**, *
 3. Click **Use this study** on a **Suggested CTMS study**, or pick a study from the list. Pick **Not in the CTMS** if the study has none.
 4. Click **Save link**.
 
-A CTMS study can link to one collection only. A study that another collection uses shows that collection's name, and you cannot pick it. To remove a link, click **Clear link**. When you change or clear a link, Navigator marks the billing rows from the old study for review in Finance.
+A CTMS study can link to one collection only. A study that another collection uses shows that collection's name, and you cannot pick it. To remove a link, click **Clear link**. When you change or clear a link, Rightview marks the billing rows from the old study for review in Finance.
 
-With no link, Navigator reads the CTMS study that has the same name as the collection. If another collection already reads that study by name, Navigator warns you before you save. Click **Link anyway** or **Cancel**. The other collection shows no data until you link it to its own study. **Patients** and **Finance** show a notice for an unlinked study. Site administrators see **Link it in Study settings**, and other users see **Ask a site admin to link it in Study settings.**
+With no link, Rightview reads the CTMS study that has the same name as the collection. If another collection already reads that study by name, Rightview warns you before you save. Click **Link anyway** or **Cancel**. The other collection shows no data until you link it to its own study. **Patients** and **Finance** show a notice for an unlinked study. Site administrators see **Link it in Study settings**, and other users see **Ask a site admin to link it in Study settings.**
 
 ## Limit extension page suggestions (site administrators)
 
@@ -116,7 +116,7 @@ Rules for each address:
 - Type a port only when the system does not use the standard port, for example `https://ctms.example.org:8443/`. Type an IP address in full, for example `http://10.0.0.5/`.
 - You can add up to 25 addresses. Rightview addresses are not allowed.
 
-Navigator checks each address when you click **Save**. If one is not valid, it shows a message and saves nothing. It then shows the addresses in a standard form, without duplicates. To suggest on every page again, delete all addresses and click **Save**.
+Rightview checks each address when you click **Save**. If one is not valid, it shows a message and saves nothing. It then shows the addresses in a standard form, without duplicates. To suggest on every page again, delete all addresses and click **Save**.
 
 The list applies to the study a user picks in the side panel, and needs extension version 1.9.0 or later. Each change is recorded in the audit log with the old and new list. Captures that users start themselves are not limited: **Use current tab**, **Save page**, Source QC, **Cross-check with EDC**, Pre-screening, and Invoice capture.
 
@@ -124,7 +124,7 @@ The list applies to the study a user picks in the side panel, and needs extensio
 
 The AI curator learns from chats in a study. It is off by default, and a site administrator turns it on for each study. After a chat turn, it saves facts that a study document or a contact answer states. Each fact is an **AI-curated** entry that later answers can cite. It never saves a fact that only a user stated.
 
-To change it, select the study, click **Manage**, open **Collection Settings**, and turn the **AI curator** switch on or off. When it is off, the curator adds no new entries and chat stops using the existing ones. Navigator does not delete them, and they stay in the **Knowledge** filter.
+To change it, select the study, click **Manage**, open **Collection Settings**, and turn the **AI curator** switch on or off. When it is off, the curator adds no new entries and chat stops using the existing ones. Rightview does not delete them, and they stay in the **Knowledge** filter.
 
 ## Delete a collection (site administrators)
 
@@ -190,7 +190,7 @@ The uploader, other members, and platform administrators can change the members.
 
 ## Personal documents
 
-A **personal document** is a file that you upload to a study for your own use, such as working notes, a draft, or a reference copy. Navigator reads it when it answers your questions in chat. Only you can see it, and it never goes into anyone else's chat answers. Other site users, medical monitors, sponsors, and site administrators cannot see it. Platform (Rightview) administrators can see it only for support.
+A **personal document** is a file that you upload to a study for your own use, such as working notes, a draft, or a reference copy. Rightview reads it when it answers your questions in chat. Only you can see it, and it never goes into anyone else's chat answers. Other site users, medical monitors, sponsors, and site administrators cannot see it. Platform (Rightview) administrators can see it only for support.
 
 You cannot share a personal document. If a team needs a file, upload a shared document and [restrict its access](#restrict-collection-and-document-access).
 

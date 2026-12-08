@@ -6,7 +6,7 @@ keywords: ["upload", "add file", "protocol", "lab manual", "PDF", "Word", "Excel
 
 # Upload documents
 
-A study **collection** holds all files for a protocol. Examples are the protocol, the lab manual, the investigator guide, slides, and spreadsheets. Navigator reads and searches these files when you ask questions in chat.
+A study **collection** holds all files for a protocol. Examples are the protocol, the lab manual, the investigator guide, slides, and spreadsheets. Rightview reads and searches these files when you ask questions in chat.
 
 ## Who can upload
 
@@ -33,7 +33,7 @@ A collection can hold PDFs and Office files together. You do not need a differen
 
 ## File size limit
 
-A study document, a confidential document, or a site-wide document can be up to 100 MB. This limit also applies when you create a collection or amend a document. Navigator sends each file straight to secure storage, so a file over 32 MB uploads the same way as a small one.
+A study document, a confidential document, or a site-wide document can be up to 100 MB. This limit also applies when you create a collection or amend a document. Rightview sends each file straight to secure storage, so a file over 32 MB uploads the same way as a small one.
 
 A personal document has a smaller limit. See [Personal documents](/collections/manage-collections#limits).
 
@@ -52,7 +52,7 @@ If a file is too large, the upload shows **File too large. Maximum upload size i
    - **Everyone at my site** - a site-wide document for every study at your site.
 6. Click **Next: Name Files →**. The next step shows a **Visible to:** line with your choice. Click **← Back** to change it.
 7. For each file, type a document type (for example `Lab Manual`). Site-wide documents do not need a document type.
-8. Optional: if a study document contains the Schedule of Assessments, select the **Schedule of Assessments** checkbox. Navigator then builds the visit schedule for the **Visits** tab.
+8. Optional: if a study document contains the Schedule of Assessments, select the **Schedule of Assessments** checkbox. Rightview then builds the visit schedule for the **Visits** tab.
 9. Click **Upload**.
 
 **Who can see this?** shows only after you add a file. You only see the options that your role allows. When processing is complete, the panel shows **Document uploaded and processed successfully.**
@@ -103,11 +103,11 @@ Use **Amend** when a document changes, for example a new protocol version.
 3. Click **Amend**.
 4. Select the new file.
 
-The new file becomes the current version. Navigator keeps the old version as history. Chat answers use the current version first.
+The new file becomes the current version. Rightview keeps the old version as history. Chat answers use the current version first.
 
 Sponsor-managed documents have no **Amend** action. Only the sponsor can update them.
 
-If the new file is identical to the current version, Navigator does not process it again.
+If the new file is identical to the current version, Rightview does not process it again.
 
 Amending a document does not rebuild its Schedule of Assessments. After the new file is processed, ask the assistant in chat to rebuild it. See [Protocol amendments](/visits/overview#protocol-amendments).
 
@@ -131,7 +131,7 @@ Use the same type names across your site.
 
 ## Processing time
 
-Large files can take a few minutes to process. You do not need to refresh the page. Navigator starts the upload service when you point at an upload control, so the first upload after a quiet period waits less. If one status check fails for a short time, Navigator checks again and the upload continues. See [Tips & tricks](/getting-started/tips-and-tricks#uploads-take-a-few-minutes---you-dont-need-to-refresh).
+Large files can take a few minutes to process. You do not need to refresh the page. Rightview starts the upload service when you point at an upload control, so the first upload after a quiet period waits less. If one status check fails for a short time, Rightview checks again and the upload continues. See [Tips & tricks](/getting-started/tips-and-tricks#uploads-take-a-few-minutes---you-dont-need-to-refresh).
 
 ## Troubleshooting
 

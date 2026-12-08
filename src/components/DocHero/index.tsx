@@ -18,7 +18,7 @@ export default function DocHero({title, subtitle, badge = 'User guide', actions}
         {actions ?? (
           <div className="rv-hero__actions">
             <a className="rv-hero__cta" href="https://sites.rightview.ai">
-              Open Navigator
+              Open Rightview
             </a>
             <Link className="rv-hero__cta rv-hero__cta--ghost" to="/changelog">
               See what&apos;s new
