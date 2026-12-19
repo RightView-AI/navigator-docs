@@ -18,13 +18,13 @@ keywords: ["artifact", "save answer", "share", "export", "download pdf", "word",
 
 The button below the answer changes to **Saved**. The artifact is linked to the active study.
 
-You can also ask chat to save an answer, for example *"Save this as a document titled Visit 2 checklist"*. A **Created artifact** link shows under the answer. Click it to open the artifact in **Study Documents**. To save two or more artifacts, name each one in the same message. Chat saves each one with its own title and content.
+You can also ask chat to save an answer, for example *"Save this as a document titled Visit 2 checklist"*. A **Created artifact** link shows under the answer. Click it to open the artifact in **Study Docs**. To save two or more artifacts, name each one in the same message. Chat saves each one with its own title and content.
 
 To save a spreadsheet, ask chat for one, for example *"Make a spreadsheet of the visit windows"*. Chat shows the table in the answer and saves it as a spreadsheet artifact. A spreadsheet artifact opens in a grid. See [Edit a spreadsheet artifact](#edit-a-spreadsheet-artifact).
 
 ## Find your artifacts
 
-1. In the sidebar, click **Study Documents**.
+1. In the sidebar, click **Study Docs**.
 2. Make sure the correct study shows at the top of the page.
 3. Click the **Artifacts** filter chip.
 
@@ -104,4 +104,4 @@ Rightview deletes the artifact right away. There is no confirmation step.
 ## Related guides
 
 - [Ask questions in chat](/chat/asking-questions)
-- [Manage collections](/collections/manage-collections)
+- [Manage Study Docs](/collections/manage-collections)

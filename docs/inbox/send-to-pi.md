@@ -11,7 +11,7 @@ You can send a chat answer to a **Principal Investigator (PI)** or another study
 ## Before you send
 
 1. Make sure the contact is registered for the study. See [PI contacts](/contacts/pi-contacts).
-2. Make sure the correct study is selected in the sidebar's **Study collection** picker.
+2. Make sure the correct study is selected in the sidebar's **Active study** picker.
 3. Wait until the chat answer is complete.
 
 ## Send an answer to a contact
@@ -46,7 +46,7 @@ When the contact answers, the button changes to **Answered**. The answer shows b
 
 Point at the label to read what Rightview checked.
 
-The answer also shows as a card with the same label on the **Study Documents** page. For an email answer, the card says **Email response from** and the name of the contact. See [Manage collections](/collections/manage-collections).
+The answer also shows as a card with the same label on the **Study Docs** page. For an email answer, the card says **Email response from** and the name of the contact. See [Manage Study Docs](/collections/manage-collections).
 
 ## Track in Notifications
 
@@ -58,3 +58,10 @@ The answer also shows as a card with the same label on the **Study Documents** p
 ## Medical monitor inbox
 
 Medical monitors use **My PI Inbox**. It shows the questions that site staff sent to them.
+
+To answer, open the question, type the answer, and sign it:
+
+- **With your password** - type your password and click **Submit answer**.
+- **With SSO** - if you sign in to Rightview through your organization's single sign-on, click **Sign with SSO**. Your organization confirms that it is you. If your site requires SSO, the password field does not show.
+
+An answer signed through OpenID Connect shows as a **Verified response**. An answer signed through SAML shows as a **Response**, because the organization's provider can reuse an earlier sign-in.

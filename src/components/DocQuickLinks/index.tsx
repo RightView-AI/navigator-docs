@@ -24,14 +24,14 @@ const LINKS: QuickLink[] = [
     description: 'Private, selected colleagues, or whole site',
   },
   {
-    to: '/collections/manage-collections#restrict-collection-and-document-access',
+    to: '/collections/manage-collections#restrict-study-and-document-access',
     label: 'Access control',
-    description: 'Limit collections and documents by user',
+    description: 'Limit studies and documents by user',
   },
   {
     to: '/chat/asking-questions',
     label: 'Ask in chat',
-    description: 'Follow-ups and study collection scope',
+    description: 'Follow-ups and study scope',
   },
   {
     to: '/getting-started/tips-and-tricks',

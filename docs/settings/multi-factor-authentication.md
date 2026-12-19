@@ -7,7 +7,7 @@ keywords: ["MFA", "2FA", "two-factor", "authenticator app", "backup codes", "los
 
 # Two-factor authentication (MFA)
 
-Administrator, editor, and medical monitor accounts need an extra sign-in step: a 6-digit code from an authenticator app. You enter it after your password or magic link. This protects the account even if someone learns the password.
+Administrator, editor, and medical monitor accounts need an extra sign-in step: a 6-digit code from an authenticator app. You enter it after your password or sign-in link. If the Rightview team records that your organization's SSO provider requires MFA for all users, you do not enter a Rightview code when you sign in with SSO. This protects the account even if someone learns the password.
 
 :::info Who needs this
 MFA applies to privileged accounts: **platform administrators**, **site administrators**, **site editors**, **private editors**, **sponsor administrators**, and **medical monitors**. Standard user accounts are not required to set it up.
@@ -17,7 +17,7 @@ MFA applies to privileged accounts: **platform administrators**, **site administ
 
 The first time you sign in on a privileged account, Rightview walks you through setup automatically - there's nothing to find in settings ahead of time.
 
-1. Sign in with your email and password (or magic link) as usual.
+1. Sign in with your email and password (or sign-in link) as usual.
 2. Rightview shows **Set up two-factor authentication**. If you don't already have an authenticator app, install one on your phone - [Google Authenticator](https://support.google.com/accounts/answer/1066447), [Microsoft Authenticator](https://www.microsoft.com/security/mobile-authenticator-app), [Authy](https://authy.com/), and [1Password](https://1password.com/) all work.
 3. Open the app and choose **Add account** / **Scan QR code**, then point your camera at the QR code Rightview shows.
    - Can't scan it? Expand **Can't scan? Enter this key manually** and type the key into your app instead.
@@ -31,7 +31,7 @@ You're enrolled - every sign-in from here on asks for a code, unless you trust t
 
 Once enrolled, signing in is a two-step process:
 
-1. Enter your email and password (or use your magic link) as usual.
+1. Enter your email and password (or use your sign-in link) as usual.
 2. Rightview shows **Enter your security code**. Type the current code from your authenticator app in **Authenticator or backup code**. If you don't have your phone, type one of your backup codes.
 3. Click **Continue**.
 

@@ -5,7 +5,7 @@ title: Roadmap
 
 # Roadmap
 
-**Last updated: December 5, 2026**
+**Last updated: December 19, 2026**
 
 ## What's coming
 
@@ -13,16 +13,16 @@ These are the themes that the team plans for the next releases. The plans are ta
 
 ### Next releases
 
-Rightview v1.2.1 is out. See the [v1.2.1 changelog](/changelog/v1-2-1). These themes are planned for a later release:
+Rightview v1.2.2 is out. See the [v1.2.2 changelog](/changelog/v1-2-2). These themes are planned for a later release:
 
-- **Voice input in chat** - you will be able to speak a question instead of typing it.
-- **Deviation checks on captured pages** - Rightview plans to flag schedule, protocol rule, consent, investigational product, sample timing and randomization deviations on the pages that the extension captures.
-- **Monitoring tab** - a dashboard plans to collect the findings from captured pages in one place, and chat will answer questions about them.
+- **Deviation checks on captured pages** - Rightview plans to flag investigational product, sample timing, randomization and data timeliness issues on the pages that the extension captures.
 - **Serious Source QC findings** - Source QC plans to mark some findings as high severity. Only an administrator will be able to resolve them.
-- **Single sign-on (SSO)** - your organization will be able to connect its own identity provider, so your team signs in to Rightview with the same account they use for other work tools. Rightview plans to support both SAML and OpenID Connect.
-- **Unofficial label for patient-facing artifacts** - Rightview plans to find artifacts that patients may see, such as a call script or recruitment text. It will label them as unofficial until a site administrator approves them.
-- **Long answers in the background** - long chat answers and artifact builds will run as background jobs, so a long task does not hold up your chat.
-- **Visit windows in your CTMS** - Rightview plans to show the protocol visit window on the scheduling screen of your CTMS.
+- **Unofficial label for patient-facing artifacts** - Rightview plans to label artifacts that patients may see, such as a call script, as unofficial until a site administrator approves them.
+- **Long answers in the background** - long chat answers and artifact builds will run as background jobs.
+- **Study Docs list and search** - a sortable list view, search in document text, and filters by tag.
+- **Finance status** - Finance users will be able to mark billable items as billed or paid, and see which items are new.
+- **Export a chat answer** - you will be able to export an answer as a printable PDF or a slide deck.
+- **Self-service trial** - a new site will be able to sign up and try Rightview for 30 days.
 
 ## Related
 

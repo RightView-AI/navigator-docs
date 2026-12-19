@@ -1,18 +1,18 @@
 ---
 sidebar_position: 1
-description: "Upload protocols, manuals, and other files to a study collection."
+description: "Upload protocols, manuals, and other files to a study in Study Docs."
 keywords: ["upload", "add file", "protocol", "lab manual", "PDF", "Word", "Excel", "supported file types", "size limit", "amend", "replace", "document type", "processing time", "failed upload"]
 ---
 
 # Upload documents
 
-A study **collection** holds all files for a protocol. Examples are the protocol, the lab manual, the investigator guide, slides, and spreadsheets. Rightview reads and searches these files when you ask questions in chat.
+A **study** holds all files for a protocol in **Study Docs**. Examples are the protocol, the lab manual, the investigator guide, slides, and spreadsheets. Rightview reads and searches these files when you ask questions in chat.
 
 ## Who can upload
 
 | Upload | Who can do it |
 | --- | --- |
-| A personal document (**Just me**) | All users who can open the **Study Documents** page |
+| A personal document (**Just me**) | All users who can open the **Study Docs** page |
 | A study document (**Everyone in this trial**) | Site administrators, site editors, and administrators |
 | A confidential document (**Confidential**) | Private Editors and administrators |
 | A site-wide document (**Everyone at my site**) | Site administrators and administrators |
@@ -29,11 +29,11 @@ See [Roles & Permissions](/reference/roles-and-permissions) for details.
 | **Web & text** | HTML (`.html`, `.htm`), Markdown (`.md`) |
 | **Images** | JPEG, PNG, TIFF, BMP, WebP |
 
-A collection can hold PDFs and Office files together. You do not need a different collection for each file type.
+A study can hold PDFs and Office files together. You do not need a different study for each file type.
 
 ## File size limit
 
-A study document, a confidential document, or a site-wide document can be up to 100 MB. This limit also applies when you create a collection or amend a document. Rightview sends each file straight to secure storage, so a file over 32 MB uploads the same way as a small one.
+A study document, a confidential document, or a site-wide document can be up to 100 MB. This limit also applies when you create a study or amend a document. Rightview sends each file straight to secure storage, so a file over 32 MB uploads the same way as a small one.
 
 A personal document has a smaller limit. See [Personal documents](/collections/manage-collections#limits).
 
@@ -41,7 +41,7 @@ If a file is too large, the upload shows **File too large. Maximum upload size i
 
 ## Upload a document
 
-1. In the sidebar, click **Study Documents**.
+1. In the sidebar, click **Study Docs**.
 2. Make sure the correct study shows at the top of the page.
 3. Click **Upload**. The **Add document** panel opens.
 4. Drag one or more files into the panel, or click to browse. The panel shows **Reading file…** while it reads the files.
@@ -59,14 +59,14 @@ If a file is too large, the upload shows **File too large. Maximum upload size i
 
 **One upload at a time:** the **Add document** panel runs one upload at a time. While an upload runs, the **Upload** button stays off. If you switch to another study, the panel closes and clears your files. The **Upload** button stays off until the earlier upload ends.
 
-**One document per type:** a collection can have only one current document for each document type. To update a document, use **Amend**. Do not upload a second file with the same type.
+**One document per type:** a study can have only one current document for each document type. To update a document, use **Amend**. Do not upload a second file with the same type.
 
-## Create a new collection
+## Create a new study
 
-Site administrators and administrators can create a collection.
+Site administrators and administrators can create a study.
 
-1. In the sidebar, click **Study Documents**.
-2. Click **New Collection** at the top right of the page. The **Create New Study Collection** dialog opens.
+1. In the sidebar, click **Study Docs**.
+2. Click **New Study** at the top right of the page. The **Create New Study** dialog opens.
 
    You can also click the study name at the top of the page and select **+ Create New**.
 3. Enter the **Protocol ID** (for example `PROTO-2024-001`).
@@ -74,23 +74,23 @@ Site administrators and administrators can create a collection.
 5. Add one or more files.
 6. Click **Next: Name Files →**.
 7. Type a document type for each file. Optional: select the **Schedule of Assessments** checkbox for the file that contains it.
-8. Site administrators: click **Next: Access →**. Then choose **All site users** or **Specific users only**.
-9. If your site has a CTMS, the same step shows a **CTMS study** list. Click **Use this study** to accept the suggested study, or pick a study from the list. Pick **Decide later** to link it later. See [Link a collection to a CTMS study](/collections/manage-collections#link-a-collection-to-a-ctms-study-site-administrators).
-10. Click **Create Study Collection**.
+8. Site administrators: click **Next: Access →**. Under **Study Docs access**, choose **All site users** or **Specific users only**.
+9. If your site has a CTMS, the same step shows a **CTMS study** list. Click **Use this study** to accept the suggested study, or pick a study from the list. Pick **Decide later** to link it later. See [Link a study to a CTMS study](/collections/manage-collections#link-a-study-to-a-ctms-study-site-administrators).
+10. Click **Create Study**.
 
-You can change access later. See [Restrict collection and document access](/collections/manage-collections#restrict-collection-and-document-access).
+You can change access later. See [Restrict study and document access](/collections/manage-collections#restrict-study-and-document-access).
 
-The new study stays selected while its files upload. The **Study Documents** page shows **Uploading document 1 of 3. Documents show here as each one finishes.** Each document shows as a card when it is ready.
+The new study stays selected while its files upload. The **Study Docs** page shows **Uploading document 1 of 3. Documents show here as each one finishes.** Each document shows as a card when it is ready.
 
 ## Follow upload progress
 
-When you create a collection or add documents, a progress message shows in the corner of the screen. It shows on every page, so you can keep working.
+When you create a study or add documents, a progress message shows in the corner of the screen. It shows on every page, so you can keep working.
 
 - While the upload runs, the message shows **Uploading** and the study name, a progress bar, and the percent processed. For more than one file, it also shows the file number, for example **File 2 of 3**.
 - When the upload is done, the message shows **is ready** after the study name.
 - If the upload fails, the message shows **Upload failed:** and the study name, with the reason.
 
-The sidebar's **Study collection** picker also shows the status next to the study name, for example **Uploading 45%** or **Upload failed**.
+The sidebar's **Active study** picker also shows the status next to the study name, for example **Uploading 45%** or **Upload failed**.
 
 A personal document that you add from chat also shows this message.
 
@@ -98,12 +98,12 @@ A personal document that you add from chat also shows this message.
 
 Use **Amend** when a document changes, for example a new protocol version.
 
-1. On the **Study Documents** page, find the document card.
+1. On the **Study Docs** page, find the document card.
 2. Click the **...** menu on the card.
 3. Click **Amend**.
 4. Select the new file.
 
-The new file becomes the current version. Rightview keeps the old version as history. Chat answers use the current version first.
+The new file becomes the current version, and the card shows **Version N**. Rightview keeps the old version as history. Chat searches only the current version. To see or open earlier versions, see [Document versions](/collections/manage-collections#document-versions).
 
 Sponsor-managed documents have no **Amend** action. Only the sponsor can update them.
 
@@ -141,12 +141,12 @@ Large files can take a few minutes to process. You do not need to refresh the pa
 | **This file could not be read.** | The file is in a synced folder, such as OneDrive or SharePoint, or it changed after you picked it. Save a copy of the file to your computer and upload the copy. |
 | **The upload could not be sent.** | The file changed after you picked it, or something on your computer or network blocked it. Save a copy of the file to your computer and try again. |
 | Upload shows a failed message | Click **Dismiss**, then upload the file again. If it fails again, contact support. |
-| Chat cannot find new content | Make sure the correct study is selected in the **Study collection** picker. Make sure processing is complete. |
+| Chat cannot find new content | Make sure the correct study is selected in the **Active study** picker. Make sure processing is complete. |
 | You do not see an audience option | Your role does not allow it. Ask a site administrator. |
 
 ## Related guides
 
-- [Manage collections](/collections/manage-collections)
-- [Restrict collection and document access](/collections/manage-collections#restrict-collection-and-document-access)
+- [Manage Study Docs](/collections/manage-collections)
+- [Restrict study and document access](/collections/manage-collections#restrict-study-and-document-access)
 - [Personal documents](/collections/manage-collections#personal-documents)
 - [Tips & tricks](/getting-started/tips-and-tricks)

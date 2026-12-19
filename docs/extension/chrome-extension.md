@@ -26,7 +26,9 @@ After the first install, Chrome opens the [Welcome page](/extension/welcome) wit
 
 1. Click the toolbar icon, or press **Alt+Shift+R**. The panel opens on the right.
 2. If you are not signed in, sign in with your Rightview account. The extension has no separate account.
-3. The panel opens to chat for one study collection. Use the collection picker at the top to change it.
+3. The panel opens to chat for one study. Use the study picker at the top to change it.
+
+If your organization uses single sign-on, click **Continue with SSO**. A sign-in window opens. If Chrome blocks it, allow pop-ups and try again.
 
 The panel shares your session with [sites.rightview.ai](https://sites.rightview.ai). After 60 minutes with no activity, Rightview signs you out. This is a PHI requirement, and you cannot extend it.
 
@@ -36,12 +38,12 @@ The icon rail on the left changes the view. Each icon has a short label, and poi
 
 | Rail label | Full name | What it does | Module |
 | --- | --- | --- | --- |
-| **Chat** | Chat | Ask questions about the selected study collection. Answers include citations. | None |
+| **Chat** | Chat | Ask questions about the selected study, the open page, other open tabs, or a file open in an online viewer. Answers include citations. | None |
 | **Source QC** | Source QC | Capture the active tab and run an ALCOA+ quality review. | Source QC |
 | **EDC check** | Cross-check with EDC | Compare EDC values with a source document, field by field. | Source QC |
 | **Screening** | Pre-screening | Check a patient record against the study eligibility criteria. | Pre-screening |
 | **Invoices** | Invoice capture | Capture invoice lines from a CTMS page into Finance. | Finance |
-| **Save page** | Save page | Save the text of the active tab as a shared study document. | None |
+| **Save page** | Save page | Save the text of the active tab as a document in Study Docs. It is private unless you share it. | None |
 | **Capture** | Passive capture | Save the pages you open while you work, or capture the open page by hand. **Experimental**. See [Passive capture](/extension/passive-capture). | Passive capture and Finance |
 | **History** | Chat history | Open your recent chats, including pre-screening runs. | None |
 
@@ -55,6 +57,20 @@ Chat in the panel works like chat in the main app. See [Ask questions in chat](/
 
 - **Open the full Rightview app** - the arrow icon at the top. It opens Rightview in a new tab.
 - **Sign out** - the icon at the top. Rightview asks **Sign out of Rightview?** Click **Sign out** to confirm. A capture in progress in the panel stops.
+
+### Ask about more than one tab
+
+1. Click **Add a tab** above the message box. The list shows your other open tabs.
+2. Pick up to 3 tabs. The line above the message box says **This page, plus:** and the tabs you picked.
+3. Ask your question. Rightview reads the active tab and the tabs you picked.
+
+Click the **X** on a tab to stop reading it. **New chat** or a change of study clears the list.
+
+### Ask about a file in an online viewer
+
+Chat also reads a file that is open in Google Docs, Sheets, or Slides, in Excel for the web, or in Word, PowerPoint, or Excel through SharePoint or OneDrive. The file can be up to 32 MB. Rightview reads the file with your own sign-in and does not save it to Study Docs. If Rightview can read only part of the file, chat says so.
+
+These features need extension version 1.14.0 or later.
 
 When an answer is a pre-screening call script, the panel shows it in sections, for example **EMR Review**, **Medication Quick Reference**, **Call Script**, **If the candidate passes**, **FAQ**, and **Sources**. You can tick the review items and questions as you go. Rightview does not save the ticks, and they reset when you open the script again.
 
@@ -77,7 +93,7 @@ Source QC reviews a source document against the ALCOA+ dimensions and the protoc
 3. The extension captures the full page of the active tab. Chrome shows a "started debugging this browser" banner until the capture finishes.
 4. Rightview analyzes the capture. The panel shows each finding as a **Flag** or a **Note**, or **No issues found**. Click **Capture again** to repeat the run.
 
-Rightview also saves the capture in **Visits → Source Quality Control**, where you can see all findings, add comments, and mark issues resolved. Click **Open in Rightview** to go there.
+Rightview also saves the capture in **Source QC** in the main app, where you can see all findings, add comments, and resolve findings. Click **Open in Rightview** to go there.
 
 A PDF or image that you open directly in its own tab is captured as the original file, and Rightview checks every page of the PDF. For a PDF from your computer, first turn on [access to local files](#allow-access-to-local-files). Then open the PDF in a Chrome tab and run as usual. This works for Source QC, the source tab in Cross-check with EDC, and Pre-screening. If the PDF is inside another page, the extension cannot get the file, and the panel shows **This tab is a PDF**. Upload that PDF to Rightview directly.
 
@@ -90,7 +106,7 @@ Auto-review checks many visits in one run. It shows only when your site has an e
 3. Rightview checks the visits from the last 30 days that it has not checked yet. Keep the panel open until the upload ends.
 4. Rightview emails you a report that lists what to review first.
 
-Open past runs in **Visits → Source Quality Control**, on the **Runs** tab.
+Open past runs in **Source QC** in the main app, on the **Runs** tab.
 
 ### Review one subject
 
@@ -101,7 +117,7 @@ Subject review checks all the records of one subject. It shows only when your si
 3. Rightview checks the subject's documents, medications, adverse events, consent and visits.
 4. The panel lists each issue, with a link to the full report.
 
-If the panel shows **Wrong study?**, pick the right study and review the subject again. Open past reviews in **Visits → Source Quality Control**, on the **Runs** tab.
+If the panel shows **Wrong study?**, pick the right study and review the subject again. Open past reviews in **Source QC** in the main app, on the **Runs** tab.
 
 ## Cross-check with EDC
 
@@ -177,12 +193,15 @@ Click **View in Finance** to see the saved lines. See [Saved invoice lines](/fin
 
 ## Save page
 
-Save page saves the text of the active tab as a shared document in the study. All users with access to the study can search and cite it. Use it for study documents such as a lab manual. Do not use it for patient records. For a private file, use **+** in chat.
+Save page saves the text of the active tab as a document in Study Docs. Use it for study documents such as a lab manual. Do not use it for patient records.
 
 1. Open the page in the active tab.
 2. In the panel, select **Save page** and click **Capture page**.
 3. Check the title and type a document type, for example "Lab Manual".
-4. Click **Save to collection**.
+4. Under **Who can see this?**, pick who can see it. **Just me** is the default: only you can see the page, and chat cites it only for you. **Everyone in this trial** makes it a shared document that all users with access to the study can search and cite.
+5. Click **Save to Study Docs**.
+
+A private page replaces your earlier private document of the same type. Rightview stores the page text as captured. It does not remove identifiers.
 
 ## Page suggestions
 

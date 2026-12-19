@@ -12,7 +12,7 @@ Site administrators have two sidebar items that other site staff do not see:
 - **Insights** shows how your site uses Rightview.
 - **Audit Log** lists the recorded actions at your site.
 
-Collection and document access are managed separately, from each collection's **Manage** dialog. See [Restrict collection and document access](/collections/manage-collections#restrict-collection-and-document-access).
+Study and document access are managed separately, from each study's **Manage** dialog. See [Restrict study and document access](/collections/manage-collections#restrict-study-and-document-access).
 
 ## Insights
 
@@ -25,7 +25,18 @@ The page shows:
 - **Question categories** for your site.
 - **Topic insights**: click **Generate insights** to group recent questions into recurring themes for each category. The result takes a moment to load.
 - **Recurring Source QC issues**.
+- **Pre-screening** - see [Pre-screening outcomes](#pre-screening-outcomes).
 - A **By Protocol** table with **Queries**, **Self-service %**, **Escalations**, **Artifacts**, and **Hours** for each study.
+
+### Pre-screening outcomes
+
+If your site has the Pre-screening module, **Insights** has a **Pre-screening** section. It shows how many patients were pre-screened for each study, and each verdict: **Likely eligible**, **Likely not eligible**, or **Needs more info**. It also shows where each run started: the Chrome extension or the web app.
+
+The verdict is the pre-screening estimate. It is not an eligibility decision.
+
+Pick one study in the **Protocol** list to see **By criterion**. For each inclusion and exclusion criterion, it shows how often the criterion was met, not met, or unknown, and how often it screened a patient out.
+
+Sponsor administrators see the same counts in **Trial Management**, for each study and site, for criteria with at least 5 runs.
 
 ### Ask chat about Insights
 
@@ -62,5 +73,5 @@ Sponsor administrators see sponsor-scoped **Insights** and protocol lists. They 
 
 ## Related guides
 
-- [Restrict collection and document access](/collections/manage-collections#restrict-collection-and-document-access)
+- [Restrict study and document access](/collections/manage-collections#restrict-study-and-document-access)
 - [Roles & Permissions](/reference/roles-and-permissions)

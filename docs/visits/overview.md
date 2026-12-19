@@ -8,17 +8,17 @@ keywords: ["visits", "SoA", "schedule of assessments", "source QC", "quality con
 
 **Visits** keeps protocol visit windows and patient progress in one place, next to the chat you use for document questions.
 
-Each view in **Visits** is a module. Rightview turns modules on for your site, and a site administrator gives them to users. See [Give a user modules](/admin/site-capacity-and-users#give-a-user-modules). **Visits** shows in the sidebar only when you have at least one of its modules. Medical monitors do not see **Visits**. **Patients** does not need a connected CTMS, though most sites that use it have one for live patient data.
+Each view in **Visits** is a module. Rightview turns modules on for your site, and a site administrator gives them to users. See [Give a user modules](/admin/site-capacity-and-users#give-a-user-modules). **Visits** shows in the sidebar only when you have the Schedule of Assessments or Patients module. **Source Quality Control** has its own **Source QC** item in the sidebar. Medical monitors and sponsor administrators do not see **Visits** or **Source QC**. **Patients** does not need a connected CTMS, though most sites that use it have one for live patient data.
 
-| View | What it shows |
-| --- | --- |
-| **Schedule of Assessments** | The protocol's visit names, windows, and the assessments at each visit |
-| **Patients** | Patients on the protocol, their current visit status, and upcoming visit windows |
-| **Source Quality Control** | Uploaded source documents and their ALCOA review results |
+| View | Where | What it shows |
+| --- | --- | --- |
+| **Schedule of Assessments** | **Visits** | The protocol's visit names, windows, and the assessments at each visit |
+| **Patients** | **Visits** | Patients on the protocol, their current visit status, and upcoming visit windows |
+| **Source Quality Control** | **Source QC** | Uploaded source documents and their ALCOA review results |
 
 ## Source Quality Control
 
-Upload a scanned or photographed source document, for example a signed consent form or a case report page, from **Visits → Source Quality Control**. You can upload one file or many. Rightview reviews each document against the ALCOA dimensions (attributable, legible, contemporaneous, original, accurate) and flags issues such as a missing signature or required field.
+Upload a scanned or photographed source document, for example a signed consent form or a case report page, from **Source QC** in the sidebar. You can upload one file or many. Rightview reviews each document against the ALCOA dimensions (attributable, legible, contemporaneous, original, accurate) and flags issues such as a missing signature or required field.
 
 Each upload is one row with its review status. Click a row to open the full analysis with findings for each dimension. The title is the subject and visit if the document has a subject link. Otherwise it is the subject identifier that Rightview reads from the page, for example **Subject 1001**, or the file name if it finds none. Older uploads of the same file show under **N versions**. Use **Search names and comments…** to find a document by name or by the text of a comment.
 
@@ -41,9 +41,17 @@ Rightview reviews up to 50 pages of a PDF. For a longer PDF, a notice shows how 
 - Each finding shows the supporting text from the page, with its location.
 - Several checks that report the same problem on a page show as one finding.
 - Findings that Rightview is not sure about show in a separate **Needs review** list. They do not fail the document.
-- Coordinators can comment on a finding and mark it resolved.
-- In **Needs review**, click **Resolve** on an item or add a comment.
+- Coordinators can comment on a finding.
 - A finding that cites the protocol has a link. Click it to open that page of the protocol.
+
+### Resolve or reopen a finding
+
+1. On a finding or a **Needs review** item, click **Resolve**.
+2. In **Resolve this item**, pick an **Outcome**: **Corrected in source**, **False positive**, **Not applicable**, or **Other**.
+3. Write a **Note** that says why.
+4. Click **Resolve**.
+
+To open it again, click **Reopen**. A note is also required. The **History** under each finding lists who resolved or reopened it, when, and why.
 
 ### Re-run and export
 
@@ -60,11 +68,11 @@ The **Subject link** card on the document shows its subject and visit. If there 
 
 If Rightview read the wrong **Subject number**, click **Change** and enter the right one. A linked document shows on the patient page and in that patient's Visit progress.
 
-Uploaded source documents are stored apart from your collection's protocol documents. Chat does not use them to answer questions.
+Uploaded source documents are stored apart from the study's protocol documents in Study Docs. Chat does not use them to answer questions.
 
 ### Source data verification
 
-The Chrome extension can compare your EDC values with a source document, field by field. See [Cross-check with EDC](/extension/chrome-extension#cross-check-with-edc). Rightview saves the result on the document's Source QC record. Open the document from **Visits → Source Quality Control** to see the **Source data verification** section. Each field shows its EDC value, its source value, and a verdict: **Match**, **Mismatch**, **Missing in EDC**, or **Missing in source**. The header shows how many fields to review.
+The Chrome extension can compare your EDC values with a source document, field by field. See [Cross-check with EDC](/extension/chrome-extension#cross-check-with-edc). Rightview saves the result on the document's Source QC record. Open the document from **Source QC** to see the **Source data verification** section. Each field shows its EDC value, its source value, and a verdict: **Match**, **Mismatch**, **Missing in EDC**, or **Missing in source**. The header shows how many fields to review.
 
 ## Build a Schedule of Assessments
 
@@ -85,13 +93,13 @@ Only **site administrators** can edit or approve a draft.
 
 The Patients view cannot calculate upcoming visits until the SoA is approved.
 
-## Matching a study collection to a CTMS trial
+## Matching a study to a CTMS trial
 
-A site administrator links each collection to its CTMS study. See [Link a collection to a CTMS study](/collections/manage-collections#link-a-collection-to-a-ctms-study-site-administrators). **Patients** reads the linked study. With no link, Rightview reads the CTMS study whose name matches the collection **Protocol ID**. If none matches, the view shows a notice that points to **Study settings**.
+A site administrator links each study to its CTMS study. See [Link a study to a CTMS study](/collections/manage-collections#link-a-study-to-a-ctms-study-site-administrators). **Patients** reads the linked study. With no link, Rightview reads the CTMS study whose name matches the study **Protocol ID**. If none matches, the view shows a notice that points to **Study settings**.
 
 ## Patient roster and visit windows
 
-When the SoA is approved and the collection is matched to a CTMS trial, **Patients** shows each patient's visit, whether they are inside or outside the window, and what is due next. It supports your own review. It does not replace clinical judgment or your CTMS as the system of record.
+When the SoA is approved and the study is matched to a CTMS trial, **Patients** shows each patient's visit, whether they are inside or outside the window, and what is due next. It supports your own review. It does not replace clinical judgment or your CTMS as the system of record.
 
 The roster shows the number of subjects and how many have an upcoming visit. If the CTMS has a visit schedule, the next visit follows it, even when it differs from the SoA. Rightview checks a limited number of subjects against the CTMS per load. The header shows how many are **not checked yet**, and **Load more** checks more. A subject with an open query has an **Open query** flag.
 
@@ -104,9 +112,9 @@ Open a patient for detail. A section shows only when your CTMS provides the data
 
 ## Protocol amendments
 
-**Standard collections:** upload the amended protocol with **Amend** on the document. See [Amend a document](/collections/upload-documents#amend-an-existing-document). Amending does not rebuild the SoA. When the file finishes processing, ask chat to rebuild the schedule. The result is a new **draft**, and nothing changes for patients or in your CTMS until a site administrator approves it.
+**Standard studies:** upload the amended protocol with **Amend** on the document. See [Amend a document](/collections/upload-documents#amend-an-existing-document). Amending does not rebuild the SoA. When the file finishes processing, ask chat to rebuild the schedule. The result is a new **draft**, and nothing changes for patients or in your CTMS until a site administrator approves it.
 
-**Sponsor-managed collections:** when a sponsor publishes an amendment to a locked collection, Rightview runs the full amendment at every affected site:
+**Sponsor-managed studies:** when a sponsor publishes an amendment to a locked study, Rightview runs the full amendment at every affected site:
 
 1. Rebuilds the SoA from the amended protocol and compares it with the prior version.
 2. For each active patient whose next visit changed, stages the new visit day. Nothing is written to your CTMS yet.
@@ -118,5 +126,5 @@ Open the **"… changes"** button above the SoA, or the matching **Notifications
 ## Related guides
 
 - [Upload documents](/collections/upload-documents) - including the Schedule of Assessments checkbox
-- [Manage collections](/collections/manage-collections)
+- [Manage Study Docs](/collections/manage-collections)
 - [Ask questions in chat](/chat/asking-questions)

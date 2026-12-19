@@ -6,7 +6,7 @@ keywords: ["finance", "billing", "billable", "billing rules", "budget", "CTA", "
 
 # Finance: billable items and billing rules
 
-**Finance** shows the billable work that Rightview finds for one study. Rightview reads patient source documents in Source QC and the pages that [passive capture](/extension/passive-capture) saves. It matches each item to the study's approved billing rules. The rules give the amount.
+**Finance** shows the billable work that Rightview finds for one study. Rightview reads patient source documents in Source QC and the pages that [passive capture](/extension/passive-capture) saves. It matches each item to the study's billing rules. The rules give the amount.
 
 ## Who can use Finance
 
@@ -16,7 +16,7 @@ All Finance users can build billing rules, match items, and move items to the co
 
 ## Open Finance
 
-1. Select a study in the **Study collection** picker.
+1. Select a study in the **Active study** picker.
 2. Click **Finance** in the sidebar.
 
 Finance opens on the **Patients** tab. The **Billing rules** tab is next to it.
@@ -33,7 +33,7 @@ Click a row to see each item, its billing rule, its amount, and its status:
 - **Possible** - counted in the total, but needs evidence that is not in the source yet.
 - **Bundled**, **No rule**, **Not billable** - not counted.
 
-Click **Source QC, page N** or **Captured page** under an item to see the page it came from. Click **All patients** to go back.
+Click **Source QC, page N** or **Evidence** under an item to see the page it came from. For a passive capture item, the **Page text** tab shows the saved text, and you can search it. Click **All patients** to go back.
 
 ### Fix the study of a captured item
 
@@ -45,9 +45,16 @@ Click **Source QC, page N** or **Captured page** under an item to see the page i
 1. Upload the CTA or budget to the study.
 2. On the **Billing rules** tab, click **Build rules from budget** (or **Rebuild from budget**).
 3. Tick the files to read. Rightview ticks the likely files for you.
-4. Click **Build rules**.
+4. If a file is not in Study Docs, use **Missing a file?**. Pick the **Document type…** (**CTA**, **Site budget**, or **Budget amendment**) and click **Upload**. The file can be PDF, Word, Excel, or CSV, up to 32 MB.
+5. Click **Build rules**. The dialog shows each step while it builds.
 
-Rightview saves a draft. A Site Admin then clicks **Approve rules**. Amounts come only from approved rules.
+Rightview saves a draft. The rules show **Built from** with the files they came from. Draft rules give amounts until a Site Admin clicks **Approve rules**. A rebuild keeps the totals for rules that stay the same.
+
+### Rules that end
+
+A rule can have an end date from the contract. A rule that ends soon shows **Ends in N days**. A rule that ended shows **Ended**. Work done on or after the end date no longer matches the rule.
+
+Each Finance user of the study gets a notification and an email up to 30 days before a rule ends. To keep billing the work, renew or amend the contract, then rebuild the rules.
 
 After you change the rules, click **Match items to rules** to match the study's items again. New items are matched without this step.
 
@@ -60,7 +67,7 @@ Site Admins can export from the **Billing rules** tab:
 
 ## Saved invoice lines
 
-Finance does not list invoice lines on its tabs. To see the lines saved with **Invoice capture** in the [Chrome side panel](/extension/chrome-extension), click **View in Finance** after you save them. You can also click an invoice card in the **Finance** section of **Study Documents**. The list is read only. Click **Back to Finance** to return.
+Finance does not list invoice lines on its tabs. To see the lines saved with **Invoice capture** in the [Chrome side panel](/extension/chrome-extension), click **View in Finance** after you save them. You can also click an invoice card in the **Finance** section of **Study Docs**. The list is read only. Click **Finance** (with the back arrow) to return, or **Study Docs** if you came from there.
 
 ## Related guides
 
