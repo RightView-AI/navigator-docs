@@ -62,7 +62,7 @@ For each chat answer, you can open a sources panel. The panel shows every docume
 
 ### Document cards
 
-Each study document and PI answer shows as a card. The cards use the same labels as the **Study Documents** page:
+Each study document and PI answer shows as a card. The cards use the same labels as the **Study Docs** page:
 
 | Card label | Meaning |
 | --- | --- |
@@ -133,4 +133,4 @@ To close the panel, click the **X**.
 
 - [Ask questions in chat](/chat/asking-questions)
 - [Send answers to a PI](/inbox/send-to-pi)
-- [Manage collections](/collections/manage-collections)
+- [Manage Study Docs](/collections/manage-collections)

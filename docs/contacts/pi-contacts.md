@@ -10,7 +10,7 @@ Contacts are the Principal Investigators and other people who can verify chat an
 
 ## Open contacts
 
-1. In the sidebar, use the **Study collection** picker to select the study.
+1. In the sidebar, use the **Active study** picker to select the study.
 2. Click **Users** in the sidebar.
 3. Site administrators see **Site users** first. Click the **External contacts** tab.
 

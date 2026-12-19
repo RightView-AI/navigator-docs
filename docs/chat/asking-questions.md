@@ -11,8 +11,8 @@ Chat is the core of Rightview. You ask a question in plain language. Rightview s
 ## Before you start
 
 1. Sign in at [sites.rightview.ai](https://sites.rightview.ai).
-2. In the sidebar, use the **Study collection** picker to select the protocol.
-3. If no collections show, ask your site administrator to create one. See [Upload documents](/collections/upload-documents).
+2. In the sidebar, use the **Active study** picker to select the study. You can also click the study name at the top of chat.
+3. If no studies show, ask your site administrator to create one. See [Upload documents](/collections/upload-documents).
 
 ## Send a question
 
@@ -139,7 +139,7 @@ In the same chat, you can ask short follow-up questions. For example, after a qu
 For best results:
 
 - Stay in the **same chat** when you ask for more detail.
-- Keep the **same study collection** selected.
+- Keep the **same study** selected.
 - If a follow-up answer seems off-topic, repeat the key detail, for example the visit or the document type.
 
 Regulatory follow-up questions can use regulatory sources and your study documents. Click **View Sources** to see every source.
@@ -148,7 +148,7 @@ Regulatory follow-up questions can use regulatory sources and your study documen
 
 - **Be specific.** Give visit numbers, procedures, or document types.
 - **Ask about one topic in each message.** Split long questions into separate messages.
-- **Select the correct collection.** Answers mainly use the documents of the selected study, plus regulatory sources when necessary.
+- **Select the correct study.** Answers mainly use the documents of the selected study, plus regulatory sources when necessary.
 
 ## Related guides
 
