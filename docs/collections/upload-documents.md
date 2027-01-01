@@ -44,14 +44,14 @@ If a file is too large, the upload shows **File too large. Maximum upload size i
 1. In the sidebar, click **Study Docs**.
 2. Make sure the correct study shows at the top of the page.
 3. Click **Upload**. The **Add document** panel opens.
-4. Drag one or more files into the panel, or click to browse. The panel shows **Reading file…** while it reads the files.
+4. Drag one or more files into the panel, or click to browse. The panel shows **Reading file…** while it reads the files. If a file is already in the study, the panel says so and gives an **Open** link.
 5. Under **Who can see this?**, select one option:
    - **Just me** - a personal document only you can see.
    - **Everyone in this trial** - a study document for all users with access to this study.
    - **Confidential** - a study document that stays hidden from site administrators. See [Confidential documents](/collections/manage-collections#confidential-documents).
-   - **Everyone at my site** - a site-wide document for every study at your site.
+   - **Everyone at my site** - a site-wide document for every study at your site. To leave out a study, clear it in the study list.
 6. Click **Next: Name Files →**. The next step shows a **Visible to:** line with your choice. Click **← Back** to change it.
-7. For each file, type a document type (for example `Lab Manual`). Site-wide documents do not need a document type.
+7. For each file, choose a type from the list, or choose **Other** and type a name. Site-wide documents do not need a document type. See [Document types](#document-types).
 8. Optional: if a study document contains the Schedule of Assessments, select the **Schedule of Assessments** checkbox. Rightview then builds the visit schedule for the **Visits** tab.
 9. Click **Upload**.
 
@@ -73,7 +73,7 @@ Site administrators and administrators can create a study.
 4. Enter the **Sponsor Name**.
 5. Add one or more files.
 6. Click **Next: Name Files →**.
-7. Type a document type for each file. Optional: select the **Schedule of Assessments** checkbox for the file that contains it.
+7. Choose a document type for each file. Optional: select the **Schedule of Assessments** checkbox for the file that contains it.
 8. Site administrators: click **Next: Access →**. Under **Study Docs access**, choose **All site users** or **Specific users only**.
 9. If your site has a CTMS, the same step shows a **CTMS study** list. Click **Use this study** to accept the suggested study, or pick a study from the list. Pick **Decide later** to link it later. See [Link a study to a CTMS study](/collections/manage-collections#link-a-study-to-a-ctms-study-site-administrators).
 10. Click **Create Study**.
@@ -119,15 +119,14 @@ Amending a document does not rebuild its Schedule of Assessments. After the new 
 
 ## Document types
 
-Document types give citations a clear label in chat. Common types are:
+The type of a document shows in citations and on its card. It also sets the folder in **Study Docs**.
 
-- Protocol document
-- Lab manual
-- Investigator guide
-- Presentation slides
-- Data collection form
+The list has two groups:
 
-Use the same type names across your site.
+- **Documents**, for example **Protocol**, **Protocol amendment**, **Investigator brochure (IB)**, **Lab manual**, **Clinical trial agreement (CTA)**, **Budget**, and **SOP**.
+- **ISF / TMF**, for example **Informed consent form (ICF)**, **CV**, **IRB / IEC approval**, **Delegation log**, **Training record**, **Medical license**, and **FDA Form 1572**.
+
+For a PDF, Rightview can suggest a type. The panel then shows **Suggested from the file. Change it if it is wrong.** If your file is not one of the listed types, choose **Other** and type a name. Use the same names across your site.
 
 ## Processing time
 

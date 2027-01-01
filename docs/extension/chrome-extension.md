@@ -26,37 +26,40 @@ After the first install, Chrome opens the [Welcome page](/extension/welcome) wit
 
 1. Click the toolbar icon, or press **Alt+Shift+R**. The panel opens on the right.
 2. If you are not signed in, sign in with your Rightview account. The extension has no separate account.
-3. The panel opens to chat for one study. Use the study picker at the top to change it.
+3. The panel opens on a home screen. Use the study picker at the top to change the study.
 
 If your organization uses single sign-on, click **Continue with SSO**. A sign-in window opens. If Chrome blocks it, allow pop-ups and try again.
 
 The panel shares your session with [sites.rightview.ai](https://sites.rightview.ai). After 60 minutes with no activity, Rightview signs you out. This is a PHI requirement, and you cannot extend it.
 
-## Panel views
+## Home screen
 
-The icon rail on the left changes the view. Each icon has a short label, and pointing at it shows the full name. You can also press **Alt+1**, **Alt+2**, and so on. **Chat**, **Save page**, and **History** always show. The other views show only if an administrator enables the module for your site.
+The home screen lists your **Workflows**, with the chat box below. You see only the workflows that you can open. Click a workflow to open it. You can also press **Alt+1**, **Alt+2**, and so on, in the order the workflows show.
 
-| Rail label | Full name | What it does | Module |
-| --- | --- | --- | --- |
-| **Chat** | Chat | Ask questions about the selected study, the open page, other open tabs, or a file open in an online viewer. Answers include citations. | None |
-| **Source QC** | Source QC | Capture the active tab and run an ALCOA+ quality review. | Source QC |
-| **EDC check** | Cross-check with EDC | Compare EDC values with a source document, field by field. | Source QC |
-| **Screening** | Pre-screening | Check a patient record against the study eligibility criteria. | Pre-screening |
-| **Invoices** | Invoice capture | Capture invoice lines from a CTMS page into Finance. | Finance |
-| **Save page** | Save page | Save the text of the active tab as a document in Study Docs. It is private unless you share it. | None |
-| **Capture** | Passive capture | Save the pages you open while you work, or capture the open page by hand. **Experimental**. See [Passive capture](/extension/passive-capture). | Passive capture and Finance |
-| **History** | Chat history | Open your recent chats, including pre-screening runs. | None |
+| Workflow | What it does | Module |
+| --- | --- | --- |
+| **Source QC** | Capture the active tab and run an ALCOA+ quality review. | Source QC |
+| **EDC check** | Compare EDC values with a source document, field by field. | Source QC |
+| **Pre-screen** | Check a patient record against the study eligibility criteria. | Pre-screening |
+| **Invoices** | Capture invoice lines from a CTMS page into Finance. | Finance |
 
-Medical monitors do not see **Source QC**, **Invoices**, or **Capture**, even when the module is on.
+Medical monitors do not see **Source QC** or **Invoices**.
 
-Each view except Chat shows a **Study** picker at the top. To start a run from the keyboard, press **Ctrl+Enter** (**Cmd+Enter** on a Mac). Click the back arrow to return to chat.
+The icons at the top of the home screen are:
+
+- **All chats** - your chats for the active study, including pre-screening runs.
+- **Save page** - see [Save page](#save-page).
+- **More** (**...**) - **Passive capture**, **Open Rightview** (the full app in a new tab), and **Sign out**. **Passive capture** shows only if you have it. See [Passive capture](/extension/passive-capture).
+
+Each workflow screen shows **Active study** at the top and a back arrow to the home screen. To start a run from the keyboard, press **Ctrl+Enter** (**Cmd+Enter** on a Mac).
 
 ## Chat
 
-Chat in the panel works like chat in the main app. See [Ask questions in chat](/chat/asking-questions). Each question in the panel also sends the visible text of the active tab, so you can ask about the page you are on. Rightview uses the page only when the question is about it. For example: *"Does this record meet Visit 2 requirements?"* Two controls are specific to the panel:
+Chat in the panel works like chat in the main app. See [Ask questions in chat](/chat/asking-questions). Each question in the panel also sends the visible text of the active tab, so you can ask about the page you are on. Rightview uses the page only when the question is about it. For example: *"Does this record meet Visit 2 requirements?"* 
 
-- **Open the full Rightview app** - the arrow icon at the top. It opens Rightview in a new tab.
-- **Sign out** - the icon at the top. Rightview asks **Sign out of Rightview?** Click **Sign out** to confirm. A capture in progress in the panel stops.
+A question that you type on the home screen starts a new chat. The back arrow on a chat goes to the home screen and keeps the chat. The chat then shows above the workflows, with **Continue** or **Answering…**. Click **New chat** above the message box to start over.
+
+When you select **Sign out**, Rightview asks **Sign out of Rightview?** A capture in progress in the panel stops.
 
 ### Ask about more than one tab
 
@@ -89,20 +92,24 @@ Source QC reviews a source document against the ALCOA+ dimensions and the protoc
 </video>
 
 1. Open the source document in a browser tab, for example a page in your EDC.
-2. In the rail, select **Source QC** and click **Capture screen and PDFs**.
-3. The extension captures the full page of the active tab. Chrome shows a "started debugging this browser" banner until the capture finishes.
-4. Rightview analyzes the capture. The panel shows each finding as a **Flag** or a **Note**, or **No issues found**. Click **Capture again** to repeat the run.
+2. On the home screen, open **Source QC**. Choose **Screen only** or **Screen + PDFs**.
+3. With **Screen only**, click **Run Source QC**. The extension captures the full page of the active tab. Chrome shows a "started debugging this browser" banner until the capture finishes.
+4. Rightview analyzes the capture. The panel shows each finding as a **Flag** or a **Note**, or **No issues found**. Click **Run again** to repeat the run.
+
+A result with no issues also shows how many pages Rightview read and which checks ran or did not run.
+
+If a screen has the same text as an earlier capture, the panel says so before it uploads. Click **Skip**, **Keep**, or **Open the earlier result**. Rightview compares only the page text, not form fields or images.
 
 Rightview also saves the capture in **Source QC** in the main app, where you can see all findings, add comments, and resolve findings. Click **Open in Rightview** to go there.
 
-A PDF or image that you open directly in its own tab is captured as the original file, and Rightview checks every page of the PDF. For a PDF from your computer, first turn on [access to local files](#allow-access-to-local-files). Then open the PDF in a Chrome tab and run as usual. This works for Source QC, the source tab in Cross-check with EDC, and Pre-screening. If the PDF is inside another page, the extension cannot get the file, and the panel shows **This tab is a PDF**. Upload that PDF to Rightview directly.
+A PDF or image that you open directly in its own tab is captured as the original file, and Rightview checks every page of the PDF. For a PDF from your computer, first turn on [access to local files](#allow-access-to-local-files). Then open the PDF in a Chrome tab and run as usual. This works for Source QC, the source tab in EDC check, and Pre-screening. If the PDF is inside another page, the extension cannot get the file, and the panel shows **This tab is a PDF**. Upload that PDF to Rightview directly.
 
 ### Auto-review
 
 Auto-review checks many visits in one run. It shows only when your site has an eClinPro portal set up.
 
 1. In eClinPro, open the study's subject list.
-2. In the **Source QC** view, click **Run auto-review**.
+2. In the **Source QC** workflow, with **Screen + PDFs** selected, click **Run auto-review**.
 3. Rightview checks the visits from the last 30 days that it has not checked yet. Keep the panel open until the upload ends.
 4. Rightview emails you a report that lists what to review first.
 
@@ -113,18 +120,18 @@ Open past runs in **Source QC** in the main app, on the **Runs** tab.
 Subject review checks all the records of one subject. It shows only when your site has an eClinPro portal set up. It needs extension version 1.13.0 or later.
 
 1. In eClinPro, open the subject's page.
-2. In the **Source QC** view, click **Review this subject**.
+2. In the **Source QC** workflow, with **Screen + PDFs** selected, click **Review this subject**.
 3. Rightview checks the subject's documents, medications, adverse events, consent and visits.
 4. The panel lists each issue, with a link to the full report.
 
 If the panel shows **Wrong study?**, pick the right study and review the subject again. Open past reviews in **Source QC** in the main app, on the **Runs** tab.
 
-## Cross-check with EDC
+## EDC check
 
-Cross-check with EDC does source data verification. It compares the values in the EDC with the source document, field by field.
+EDC check does source data verification. It compares the values in the EDC with the source document, field by field.
 
 1. Open the source document in one tab and the EDC form in another.
-2. In the rail, select **EDC check**. The **Cross-check** view opens.
+2. On the home screen, open **EDC check**.
 3. In **Source tab**, pick the tab with the source document. The default is the active tab, and **Use current tab** selects the tab you are on.
 4. In **EDC tab (optional)**, pick the EDC form tab. The panel remembers your last EDC site. The list does not show the source tab, PDF tabs, or image tabs.
 5. Click **Compare with EDC**.
@@ -153,7 +160,7 @@ Pre-screening checks a patient record against the inclusion and exclusion criter
 </video>
 
 1. Open the patient record in a browser tab, for example in your EMR. It can be a web page or a PDF. For a PDF from your computer, first turn on [access to local files](#allow-access-to-local-files). A PDF inside another page cannot be read, so open it in its own tab or upload it to Rightview.
-2. In the rail, select **Screening** and click **Check eligibility**.
+2. On the home screen, open **Pre-screen** and click **Check eligibility**.
 3. The panel shows each step and a check mark as it ends. Click **Cancel** to stop.
 4. Read the result. Click **Check again** to run it again.
 
@@ -179,14 +186,14 @@ Click **Show all evidence on the page** to mark the supporting text on the patie
 
 ### Ask follow-up questions
 
-Click **Continue in chat** under the result to ask follow-up questions about the verdict. Each run is saved as a chat named with the study and run time, for example **Pre-screening · FLOW_NCT03819153 · Oct 12, 12:33 AM**. Open past runs from **History**.
+Click **Continue in chat** under the result to ask follow-up questions about the verdict. Each run is saved as a chat named with the study and run time, for example **Pre-screening · FLOW_NCT03819153 · Oct 12, 12:33 AM**. Open past runs from **All chats**.
 
 ## Invoice capture
 
 Invoice capture reads invoice lines from a CTMS page and saves them in Finance. 
 
 1. Open the invoice page in your CTMS.
-2. In the rail, select **Invoices** and click **Capture invoices**.
+2. On the home screen, open **Invoices** and click **Capture invoices**.
 3. Untick the rows you do not want, then click **Save**.
 
 Click **View in Finance** to see the saved lines. See [Saved invoice lines](/finance/finance-desk#saved-invoice-lines).
@@ -196,7 +203,7 @@ Click **View in Finance** to see the saved lines. See [Saved invoice lines](/fin
 Save page saves the text of the active tab as a document in Study Docs. Use it for study documents such as a lab manual. Do not use it for patient records.
 
 1. Open the page in the active tab.
-2. In the panel, select **Save page** and click **Capture page**.
+2. Click the **Save page** icon at the top of the home screen, then click **Capture page**.
 3. Check the title and type a document type, for example "Lab Manual".
 4. Under **Who can see this?**, pick who can see it. **Just me** is the default: only you can see the page, and chat cites it only for you. **Everyone in this trial** makes it a shared document that all users with access to the study can search and cite.
 5. Click **Save to Study Docs**.
@@ -221,12 +228,12 @@ The extension suggests only the views your account can open. For example, a medi
 ## Troubleshooting
 
 - **The panel is blank or does not load chat** - Your session may have timed out. Close the panel and open it again. If the problem continues, contact your Rightview administrator.
-- **A view is not in the icon rail** - An administrator did not enable that module for your site.
+- **A workflow is not on the home screen** - Your site does not have that module, or you do not have it. Ask your site administrator.
 - **Source QC shows "This tab is a PDF"** - Upload the PDF to Rightview directly. See [Source Quality Control](/visits/overview#source-quality-control).
 - **The capture fails on a local file** - See [Allow access to local files](#allow-access-to-local-files).
-- **Rightview captured the wrong page** - Source QC, Pre-screening, Invoice capture, and Save page use the active tab. Make sure the correct tab is active first. Cross-check with EDC uses the tabs you select.
+- **Rightview captured the wrong page** - Source QC, Pre-screening, Invoice capture, and Save page use the active tab. Make sure the correct tab is active first. EDC check uses the tabs you select.
 - **No page suggestions show** - Open the panel and sign in first. Suggestions show only for views your account can open. Also check that the toolbar icon does not show **OFF**. If you updated the extension, reload the page.
-- **Cross-check with EDC shows no tabs** - Open the source and EDC pages in normal browser tabs. Click the back arrow, then select **EDC check** again.
+- **EDC check shows no tabs** - Open the source and EDC pages in normal browser tabs. Click the back arrow, then open **EDC check** again.
 
 ## Allow access to local files
 

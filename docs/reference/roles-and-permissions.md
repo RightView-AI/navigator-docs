@@ -40,10 +40,10 @@ Rightview uses role-based access. Your administrator assigns a role when your ac
 | Reset MFA for a site editor | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Link a study to a CTMS study | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Give users product modules | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Finance: see billable items and billing rules, build billing rules, **Match items to rules**, change the study of a captured item | ✅ | ❌ | ✅ | ✅ | ✅ |
-| Finance: **Approve rules**, **Export report**, **Export summary** | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Finance: see billable items and billing rules, build billing rules, **Match items to rules**, mark items (billed, paid, note, flag, assign a rule), change the study of a captured item | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Finance: change draft rules, **Approve rules**, **Export report**, **Export summary** | ❌ | ❌ | ❌ | ❌ | ✅ |
 
-The Finance rows apply only when your site has the Finance module and you have been given it. Platform administrators can also approve billing rules and export reports. See [Finance](/finance/finance-desk) and [Give a user modules](/admin/site-capacity-and-users#give-a-user-modules).
+The Finance rows apply only when your site has the Finance module and you have been given it. Platform administrators can also change, approve, and export. See [Finance](/finance/finance-desk) and [Give a user modules](/admin/site-capacity-and-users#give-a-user-modules).
 
 ### Sponsor-side
 
@@ -76,7 +76,7 @@ Manages study documents without full site-admin access. Can upload study documen
 Uploads and manages **confidential** documents that stay hidden from site administrators, and sets which members can see them. Can delete confidential documents only, not shared ones. Has no other site-admin powers. A platform administrator assigns this role.
 
 ### Site Admin
-Full control over the site's studies, artifacts, analytics, and PI contacts. Sees the site's [Audit Log](/admin/site-settings#audit-log). Can delete protocol documents, rename studies, and set [study or document access](/collections/manage-collections#restrict-study-and-document-access) from **Manage** on a study. Sees all studies at the site, even with access restrictions. Confidential documents from a Private Editor stay hidden from Site Admins. Approves sponsor amendment schedule changes before they go to the CTMS. In Finance, approves billing rules and exports reports.
+Full control over the site's studies, artifacts, analytics, and PI contacts. Sees the site's [Audit Log](/admin/site-settings#audit-log). Can delete protocol documents, rename studies, and set [study or document access](/collections/manage-collections#restrict-study-and-document-access) from **Manage** on a study. Sees all studies at the site, even with access restrictions. Confidential documents from a Private Editor stay hidden from Site Admins. Approves sponsor amendment schedule changes before they go to the CTMS. In Finance, changes draft rules, approves billing rules, and exports reports.
 
 ## Treatment arms
 

@@ -22,7 +22,7 @@ The first time you sign in on a privileged account, Rightview walks you through 
 3. Open the app and choose **Add account** / **Scan QR code**, then point your camera at the QR code Rightview shows.
    - Can't scan it? Expand **Can't scan? Enter this key manually** and type the key into your app instead.
 4. Type the current 6-digit code from your app into the box and click **Confirm and continue**.
-5. Rightview shows **8 backup codes**. Click **Copy all codes** and save them somewhere safe - a password manager or a printed note in a secure location. Each code works once and lets you sign in if you lose access to your authenticator app.
+5. Rightview shows **8 backup codes**. Each code has 16 characters. Click **Copy all codes** and save them somewhere safe - a password manager or a printed note in a secure location. Each code works once and lets you sign in if you lose access to your authenticator app.
 6. Enter the current app code one more time and click **Finish sign-in**. To skip the code on this browser for 30 days, check **Trust this computer for 30 days (skip the code next time)** first.
 
 You're enrolled - every sign-in from here on asks for a code, unless you trust the device (below).
@@ -43,7 +43,7 @@ Trust ends after 30 days. It also ends if you clear the browser's cookies. When 
 
 ## Using backup codes
 
-If you don't have your phone, enter one of the 8 backup codes you saved during setup in place of the 6-digit app code. Each backup code works once. You cannot get new backup codes on their own. If you are running low, ask for an MFA reset. You get 8 new codes when you set up MFA again.
+If you don't have your phone, enter one of the 8 backup codes you saved during setup in place of the 6-digit app code. Each backup code works once. You can type it with or without the dashes. You cannot get new backup codes on their own. If you are running low, ask for an MFA reset. You get 8 new codes when you set up MFA again.
 
 ## Losing access to your authenticator app
 
