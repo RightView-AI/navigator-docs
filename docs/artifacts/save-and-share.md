@@ -36,6 +36,8 @@ You see your own artifacts and the artifacts that others shared with you.
 
 Click the artifact card. The artifact opens in a window. The window shows who made the artifact and if it is shared.
 
+In the window, click a citation to open the cited document.
+
 The bottom of the window has **Download PDF** and **Download Word**. If the artifact has a table, it also has **Download Excel**. The creator also sees **Edit** and **Share**.
 
 ## Download or print an artifact
@@ -98,8 +100,7 @@ Only the creator of an artifact and platform administrators can delete it.
 
 1. Click the **...** menu on the card.
 2. Click **Delete**.
-
-Rightview deletes the artifact right away. There is no confirmation step.
+3. Confirm. You cannot undo it.
 
 ## Related guides
 

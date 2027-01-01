@@ -24,13 +24,23 @@ While Rightview works, a **Working** panel shows each step as a chip, for exampl
 
 To stop the answer early, click the send button again. It now shows a stop icon.
 
-If you leave the page while Rightview answers, your question stays. The answer fills in when it is ready.
+If you leave the page while Rightview answers, your question stays. The answer shows **Still working on this answer...** and fills in when it is ready. If it does not finish, ask again.
+
+If an answer fails after you approved a change, check the record before you ask again.
 
 You can type your next question while Rightview answers. Press **Enter**. The message box shows **queued**, and Rightview sends the question when the current answer ends.
 
 The answer text shows while Rightview writes it. Answers can include tables, nested lists, formatted math formulas, and [charts and visual blocks](#charts-and-visual-blocks).
 
 When an answer needs several searches, Rightview runs independent searches at the same time. If the model is slow to start, Rightview sends a second request and uses the first reply.
+
+## Check a list of medicines
+
+Paste two or more medicines, for example a pharmacy fill list, and ask if the patient can take them. Select the study first. The answer has one row for each medicine, with its status: **Allowed**, **Prohibited**, **Washout needed**, or **Cannot tell**. Verify the result with the protocol citations.
+
+## Change a document that chat wrote
+
+To change a document that chat wrote in this conversation, ask for the change. For example, *make it shorter*, *translate the call script into Spanish*, or *put it in a table*.
 
 ## Questions on CTMS data
 

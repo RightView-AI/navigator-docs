@@ -6,7 +6,7 @@ keywords: ["study docs", "study documents", "collection", "version history", "pr
 
 # Manage Study Docs
 
-The **Study Docs** page shows the documents, verified answers, and artifacts for the active study as cards.
+The **Study Docs** page shows the documents, verified answers, and artifacts for the active study, in folders.
 
 ## Open the Study Docs page
 
@@ -24,7 +24,22 @@ When you return to the Rightview tab or window, the document list refreshes. A p
 
 ## Find an item
 
-Type in **Search this study…** to filter cards by title or label, or click a filter chip: **All**, **Documents** (including your personal and confidential documents), **Knowledge** (verified answers and AI-curated notes), **Artifacts**, or **Site-wide** (documents that apply to every study at your site). A line under the chips says what the selected chip holds.
+Type in **Search this study…** to filter by title or label, or click a filter chip:
+
+- **All**
+- **Documents** - files uploaded to this study.
+- **ISF / TMF** - regulatory records, such as IRB approvals, consent forms, CVs, training records, and logs. The document type decides this.
+- **Knowledge** - verified answers and AI-curated notes.
+- **Artifacts**
+- **Site-wide** - documents for every study at your site.
+
+A line under the chips says what the selected chip holds.
+
+## Folders and views
+
+Items are in folders with the same names as the chips. Click a folder name to close or open it.
+
+Select **Cards view** or **List view**. In the list, sort by **Name**, **Type**, **Version**, **Date**, **Owner**, or **Visibility**. Rightview keeps your choice of view in this browser.
 
 ## Read the cards
 
@@ -41,6 +56,8 @@ Each card also shows who can see it: **Just me**, **Everyone in this study**, **
 
 Click a card to open it. A document opens in the viewer. A contact answer or an artifact opens in a dialog.
 
+A contact answer shows the question, the answer, who answered and when, and the sources cited in the chat. **Open chat** shows if you can open that chat.
+
 ## Shortcuts to other records
 
 The page also has shortcuts to records that live in other views. A shortcut opens the record in its own view, and you cannot change a record from it. The search box finds shortcuts.
@@ -53,7 +70,7 @@ The page also has shortcuts to records that live in other views. A shortcut open
 
 - The Schedule of Assessments card shows **Draft** or **Approved**, the version, and the save date.
 - A patient source document card shows the subject and visit, or the file name if there is no link, and a badge: **Analyzing…**, **Failed**, **Pass**, **Issues found**, or **Complete**.
-- The Finance section starts with the **Billing rules** card (**Approved** or **Draft**, number of rules, save date). An **Invoice** card follows for each imported invoice, showing how it came in: **File import**, **CTMS sync**, or **Screen capture**.
+- The Finance section starts with the **Billing rules** card (**Approved** or **Draft**, number of rules, save date). An **Invoice** card follows for each saved invoice. It shows how the lines came in (**File import**, **CTMS sync**, or **Screen capture**), the number of lines, the total, and the date of the last update.
 
 A section shows its first row. Click **Show all** or **Collapse**, and **Load more** for the next cards. After a shortcut opens a record, click **Study Docs** (with the back arrow) at the top to go back.
 
@@ -66,7 +83,7 @@ Click the **...** menu on a card. The actions depend on your role and the item.
 | Document | **Download**, **Amend**, **Rename**, **Manage access**, **Version history** (only when it has more than one version), **Delete** |
 | Contact answer | **Delete** (site administrators and administrators) |
 | Artifact | **Download PDF**, **Download Word**, **Download Excel** (only when the artifact has a table), **Print**. The creator also sees **Edit**, **Share**, and **Delete**. |
-| Site-wide document | **Download** |
+| Site-wide document | **Download**. Site administrators and administrators also see **Choose studies** and **Delete**. |
 
 Sponsor-managed documents have no **Amend**, **Rename**, or **Delete**. Only the sponsor can change them. On a personal document, you see **Download**, and **Delete** if you uploaded it. On a confidential document, members see **Manage access** and **Delete**, and there is no **Download**.
 
@@ -116,7 +133,7 @@ With no link, Rightview reads the CTMS study that has the same name as the Right
 
 The Chrome extension can suggest a view on the page you open, for example **Run Source QC** on a source document. By default it can suggest on every page. You can limit suggestions for a study to your site's own systems, for example the EHR, the EDC, and the CTMS. The extension then does not read other pages for suggestions.
 
-1. Select the study and click **Manage** to open **Study Settings**.
+1. Click **Extension settings** in the sidebar and pick the study.
 2. In **Extension page suggestions**, type one web address on each line, for example `https://ehr.example-hospital.org/`.
 3. To allow PDFs and pages that users open from their computer, select **Local files**.
 4. Click **Save**.
@@ -131,7 +148,7 @@ Rules for each address:
 
 Rightview checks each address when you click **Save**. If one is not valid, it shows a message and saves nothing. It then shows the addresses in a standard form, without duplicates. To suggest on every page again, delete all addresses and click **Save**. With an empty list, [passive capture](/extension/passive-capture) saves no pages for the study.
 
-The list applies to the study a user picks in the side panel, and needs extension version 1.9.0 or later. Each change is recorded in the audit log with the old and new list. Captures that users start themselves are not limited: **Use current tab**, **Save page**, Source QC, **Cross-check with EDC**, Pre-screening, and Invoice capture.
+The list applies to the study a user picks in the side panel, and needs extension version 1.9.0 or later. Each change is recorded in the audit log with the old and new list. Captures that users start themselves are not limited: **Use current tab**, **Save page**, Source QC, **EDC check**, Pre-screening, and Invoice capture.
 
 ## Turn the AI curator on or off (site administrators)
 

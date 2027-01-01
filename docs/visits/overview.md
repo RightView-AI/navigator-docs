@@ -42,6 +42,7 @@ Rightview reviews up to 50 pages of a PDF. For a longer PDF, a notice shows how 
 - Several checks that report the same problem on a page show as one finding.
 - Findings that Rightview is not sure about show in a separate **Needs review** list. They do not fail the document.
 - Coordinators can comment on a finding.
+- A result also shows how many pages Rightview read and which checks ran or did not run, when it has no findings to review.
 - A finding that cites the protocol has a link. Click it to open that page of the protocol.
 
 ### Resolve or reopen a finding
@@ -72,7 +73,7 @@ Uploaded source documents are stored apart from the study's protocol documents i
 
 ### Source data verification
 
-The Chrome extension can compare your EDC values with a source document, field by field. See [Cross-check with EDC](/extension/chrome-extension#cross-check-with-edc). Rightview saves the result on the document's Source QC record. Open the document from **Source QC** to see the **Source data verification** section. Each field shows its EDC value, its source value, and a verdict: **Match**, **Mismatch**, **Missing in EDC**, or **Missing in source**. The header shows how many fields to review.
+The Chrome extension can compare your EDC values with a source document, field by field. See [EDC check](/extension/chrome-extension#edc-check). Rightview saves the result on the document's Source QC record. Open the document from **Source QC** to see the **Source data verification** section. Each field shows its EDC value, its source value, and a verdict: **Match**, **Mismatch**, **Missing in EDC**, or **Missing in source**. The header shows how many fields to review.
 
 ## Build a Schedule of Assessments
 

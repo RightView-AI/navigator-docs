@@ -18,7 +18,9 @@ Study and document access are managed separately, from each study's **Manage** d
 
 Click **Insights** in the sidebar. The page shows your site. Use the **Protocol** list to show one study or **All protocols**.
 
-The page shows:
+The page has two tabs, **Overview** and **Usage**.
+
+**Overview** shows:
 
 - Cards for **Total Queries**, **Time Saved**, **Self-Service Rate**, **Escalations**, and **Artifacts Created**. The self-service rate is the share of questions answered without an escalation to a contact.
 - Daily usage for the last 30 days.
@@ -28,6 +30,10 @@ The page shows:
 - **Pre-screening** - see [Pre-screening outcomes](#pre-screening-outcomes).
 - A **By Protocol** table with **Queries**, **Self-service %**, **Escalations**, **Artifacts**, and **Hours** for each study.
 
+### Usage
+
+The **Usage** tab shows requests, active users, and errors, by surface (web app or Chrome extension) and by question category. Choose 7, 30, or 90 days, or set your own dates.
+
 ### Pre-screening outcomes
 
 If your site has the Pre-screening module, **Insights** has a **Pre-screening** section. It shows how many patients were pre-screened for each study, and each verdict: **Likely eligible**, **Likely not eligible**, or **Needs more info**. It also shows where each run started: the Chrome extension or the web app.
@@ -36,7 +42,7 @@ The verdict is the pre-screening estimate. It is not an eligibility decision.
 
 Pick one study in the **Protocol** list to see **By criterion**. For each inclusion and exclusion criterion, it shows how often the criterion was met, not met, or unknown, and how often it screened a patient out.
 
-Sponsor administrators see the same counts in **Trial Management**, for each study and site, for criteria with at least 5 runs.
+Sponsor administrators see these counts on their **Enrollment** page, under **Why patients screen out**, for criteria with at least 5 runs.
 
 ### Ask chat about Insights
 
@@ -69,7 +75,7 @@ Click **Export CSV** to download the filtered list as a CSV file. The export hol
 
 ## Sponsor Insights
 
-Sponsor administrators see sponsor-scoped **Insights** and protocol lists. They do not upload documents or use chat in the main Rightview workspace.
+Sponsor administrators see their sponsor's data on their own pages: **Site performance**, **Risks**, **Enrollment**, and **Questions**. Usage by surface and category is on **Questions**.
 
 ## Related guides
 

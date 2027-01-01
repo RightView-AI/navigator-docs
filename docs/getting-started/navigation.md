@@ -27,7 +27,9 @@ The **Active study** group holds the study picker and the items for that study:
 | **Study Docs** | Search, upload, and manage the documents, knowledge, and artifacts for the selected study. See [Study Docs view](#study-docs-view). | Everyone |
 | **Visits** | Open the **Schedule of Assessments** and **Patients** tabs. Point at **Visits** to pick a tab. See [Visits & Schedule of Assessments](/visits/overview). | Sites with the Schedule of Assessments or Patients module, for users who have it. Not medical monitors or sponsor administrators. |
 | **Source QC** | Open Source Quality Control in one click. See [Source Quality Control](/visits/overview#source-quality-control). | Sites with the Source QC module, for users who have it. Not medical monitors or sponsor administrators. |
-| **Finance** | See billable work found in source records, and build the study's billing rules. See [Finance](/finance/finance-desk). | Sites with the Finance module, for users who have it. Not medical monitors. |
+| **Finance** | See billable work found in source records, and build the study's billing rules. See [Finance](/finance/finance-desk). | Sites with the Finance module, for users who have it. Not medical monitors or sponsor administrators. |
+
+If your site has Source QC or Finance and you do not, the item shows with a lock. Click it to see which site administrator to ask. Medical monitors and sponsor administrators do not see locked items.
 
 The **Site** group holds the items for your whole site. The active study does not change what they show.
 
@@ -36,6 +38,7 @@ The **Site** group holds the items for your whole site. The active study does no
 | **Users** | Use PI contacts for **Ask a Contact**. Site administrators also see a **Site users** tab to invite teammates. See [Users & site capacity](/admin/site-capacity-and-users). | Everyone except medical monitors |
 | **Insights** | See usage analytics, topic insights, and pre-screening outcomes. See [Insights and Audit Log](/admin/site-settings). | Site administrators and platform administrators |
 | **Audit Log** | See the recorded actions at your site, including failed sign-ins. See [Audit Log](/admin/site-settings#audit-log). | Site administrators |
+| **Extension settings** | Set up the Chrome extension for each study and for your site. See [Passive capture](/extension/passive-capture) and [page suggestions](/collections/manage-collections#limit-extension-page-suggestions-site-administrators). | Site administrators and platform administrators |
 
 At the bottom of the sidebar:
 
@@ -46,8 +49,6 @@ At the bottom of the sidebar:
 
 The app version shows at the bottom of the sidebar. Click it to see What's New again.
 
-Sponsor administrators also have **Chat**. It answers from their own sponsor's data only.
-
 **Finance** is also an optional module. When it is on, the Chrome side panel also shows **Invoice capture**.
 
 ## Study Docs view
@@ -55,7 +56,8 @@ Sponsor administrators also have **Chat**. It answers from their own sponsor's d
 **Study Docs** shows one study at a time. Use the picker at the top of the page to switch the study.
 
 - **Search this study** finds documents, knowledge, and artifacts in the study.
-- The **All**, **Documents**, **Knowledge**, **Artifacts**, and **Site-wide** filters narrow the cards. A line under the filters says what the selected filter holds.
+- The **All**, **Documents**, **ISF / TMF**, **Knowledge**, **Artifacts**, and **Site-wide** filters narrow the list. A line under the filters says what the selected filter holds.
+- Items are in folders. Select **Cards view** or **List view**.
 - **Upload** adds files. Everyone can upload a personal document. Your role controls the other **Who can see this?** options.
 - **New Study** opens the **Create New Study** dialog. You can also select **+ Create New** in the study picker. Only site administrators and administrators see these.
 - **Manage** opens the study settings. Only site administrators see it.
@@ -80,7 +82,7 @@ On small screens, tap the **menu** icon (☰) in the top-left to open the sideba
 
 Platform administrators see a **Management** section with a **Platform** link, and a list to view the app as another role, for example **Site admin**.
 
-Sponsor administrators do not use the main workspace. After sign-in, Rightview opens the sponsor page. It lists the sponsor's studies at enrolled sites. The **Management** section has a **Sponsor** link back to that page.
+Sponsor administrators have their own sidebar: **Site performance** (opens first), **Risks**, **Enrollment**, **Questions**, **Study Docs**, and **Chat**. The study and site pickers on the first four pages keep your choice from page to page. **Chat** answers from the sponsor's own data only.
 
 Site administrators manage study access from **Manage** on a study. See [Restrict study and document access](/collections/manage-collections#restrict-study-and-document-access).
 
